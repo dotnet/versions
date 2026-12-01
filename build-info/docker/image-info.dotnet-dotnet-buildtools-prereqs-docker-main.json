@@ -5,39 +5,73 @@
       "repo": "dotnet-buildtools/prereqs",
       "images": [
         {
+          "productVersion": "10.0",
           "platforms": [
             {
-              "dockerfile": "src/alpine/3.24/helix/Dockerfile",
+              "dockerfile": "src/ubuntu/24.04/net10.0/sdk-electron/amd64/Dockerfile",
               "simpleTags": [
-                "alpine-3.24-helix-arm64v8"
+                "ubuntu-24.04-net10.0-sdk-electron-amd64",
+                "ubuntu-24.04-net10.0-vscode-csharp-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:7d944708cd5e7220952027e22e00043b85916627f2624640d00a632d8192bf18",
-              "baseImageDigest": "library/alpine@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:1d9be2ecad0ab0b1189d9b92af922dbbb5478f742d35fdf7411625803c9f804f",
+              "baseImageDigest": "mcr.microsoft.com/dotnet/sdk@sha256:8c6edfb26c85153f236d26efebd9ad349aec403583f343f201ee67838b23658d",
               "osType": "Linux",
-              "osVersion": "alpine3.24",
-              "architecture": "arm64",
-              "created": "2026-11-16T22:34:49.8023026Z",
-              "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/0715bc0c54f24bfa7c80cbd07398e945927f6799/src/alpine/3.24/helix/Dockerfile",
+              "osVersion": "noble",
+              "architecture": "amd64",
+              "created": "2026-11-23T20:24:57.2779019Z",
+              "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/29108f07237ae93a3fc9faee9b05359d87eab42b/src/ubuntu/24.04/net10.0/sdk-electron/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:00c4c94d6c3cbac3bcb06ba0919b1f004092637866188d9d498b4892abc11014",
-                  "size": 17554193
+                  "digest": "sha256:5097cabdc9809d7b3400bc7563c9a84b5a49f9f994018f044f905ff27010dc15",
+                  "size": 141515427
                 },
                 {
-                  "digest": "sha256:f323e4a67d61cc6c8d5c2b9857b95db7c154cd2bf5932c3972aa3e49e044a09f",
-                  "size": 4049947
+                  "digest": "sha256:08a61e7a17778e226a36722dc67520e781e63e207d424f09bd2ba8015ea065a7",
+                  "size": 1290
                 },
                 {
-                  "digest": "sha256:62c12963e3a13f669ba5afc02af345201b7098c00193140481e90bd740a1d734",
-                  "size": 1057
+                  "digest": "sha256:a629e3e656787de006876a6232769d5769cf72026912605d3853d9623d4d3a49",
+                  "size": 18034031
                 },
                 {
-                  "digest": "sha256:bda4e951fe73a6fa32e4aa88b5c21c3bb872d7ad3c4c58819fcbf8817989abae",
-                  "size": 167741355
+                  "digest": "sha256:afa2db01cd042d750d662070e1e19c66b5bd1bf8993b7593b40f9c0b6e5ec643",
+                  "size": 534
                 },
                 {
-                  "digest": "sha256:b90627b8f4292fd3cb63f0f27f0b11c37f04ba88ef3b78d4948ea0ace18c85e9",
-                  "size": 4190595
+                  "digest": "sha256:800232ebc0dbf2b71b5af8fa525ea43381dcd031b91242d38e8a9754b215a440",
+                  "size": 18521822
+                },
+                {
+                  "digest": "sha256:29aed2355470dc5b1f42e8215cefb4a56670e12dcdcd2fe3dc30878d05681549",
+                  "size": 192528693
+                },
+                {
+                  "digest": "sha256:3a7f911e6721441d2e026e23cb41bc3995930ba46ac561d843c2a77cf613df9a",
+                  "size": 23841682
+                },
+                {
+                  "digest": "sha256:a686b46158b9a6f20bf4261c9844ac6dd63820dbb8f1da04185a3efbc4ce5fb2",
+                  "size": 12764978
+                },
+                {
+                  "digest": "sha256:284415d0a19c858eb3f4b0383bb136d6583e37e8549dc2291855c3664937243f",
+                  "size": 153
+                },
+                {
+                  "digest": "sha256:09eb790fe043f90296c83ab3261fb267117e7a97af841db372fde2ffaf709d94",
+                  "size": 36626896
+                },
+                {
+                  "digest": "sha256:144d69bcdcfa54ab102f761361cfd684f90cc640d6e46ba3b97fc3f8e62a4207",
+                  "size": 3563
+                },
+                {
+                  "digest": "sha256:32c022ca0fbb5a4fdaebacccac5b548638df7fa515288017656e56f725cd8626",
+                  "size": 16778092
+                },
+                {
+                  "digest": "sha256:19d292854cf751169739546b2f3b4a832464be71f81500614c8736c2b78a23e3",
+                  "size": 30653073
                 }
               ]
             }
@@ -579,6 +613,45 @@
                 {
                   "digest": "sha256:65a28aac190acedef9641ef1fe0a534d87761f771c07944b54d40fcab2536913",
                   "size": 3267733
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "platforms": [
+            {
+              "dockerfile": "src/alpine/3.24/helix/Dockerfile",
+              "simpleTags": [
+                "alpine-3.24-helix-arm64v8"
+              ],
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:7d944708cd5e7220952027e22e00043b85916627f2624640d00a632d8192bf18",
+              "baseImageDigest": "library/alpine@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf",
+              "osType": "Linux",
+              "osVersion": "alpine3.24",
+              "architecture": "arm64",
+              "created": "2026-11-16T22:34:49.8023026Z",
+              "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/0715bc0c54f24bfa7c80cbd07398e945927f6799/src/alpine/3.24/helix/Dockerfile",
+              "layers": [
+                {
+                  "digest": "sha256:00c4c94d6c3cbac3bcb06ba0919b1f004092637866188d9d498b4892abc11014",
+                  "size": 17554193
+                },
+                {
+                  "digest": "sha256:f323e4a67d61cc6c8d5c2b9857b95db7c154cd2bf5932c3972aa3e49e044a09f",
+                  "size": 4049947
+                },
+                {
+                  "digest": "sha256:62c12963e3a13f669ba5afc02af345201b7098c00193140481e90bd740a1d734",
+                  "size": 1057
+                },
+                {
+                  "digest": "sha256:bda4e951fe73a6fa32e4aa88b5c21c3bb872d7ad3c4c58819fcbf8817989abae",
+                  "size": 167741355
+                },
+                {
+                  "digest": "sha256:b90627b8f4292fd3cb63f0f27f0b11c37f04ba88ef3b78d4948ea0ace18c85e9",
+                  "size": 4190595
                 }
               ]
             }
@@ -7607,21 +7680,21 @@
               "simpleTags": [
                 "centos-stream-10-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:e1f7e411ae5eef2e64c7ffe10215af57d32bff6a654bd1d8b86b1bca4897d244",
-              "baseImageDigest": "quay.io/centos/centos@sha256:b042adb7687b322f80765277b552dcdd9c5f98bd3ca64e2f46175d2ae55fc82b",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:73a384e10ada8bc170a5c54238afdf5159ea6c7f9448f8b08c7d944d9a80a488",
+              "baseImageDigest": "quay.io/centos/centos@sha256:abf577fce5826c48210096f341287db694188426dcc0f8b68a02d0d96b936d33",
               "osType": "Linux",
               "osVersion": "centos-stream10",
               "architecture": "amd64",
-              "created": "2026-11-25T03:50:36.1319335Z",
+              "created": "2026-12-01T04:28:11.5859591Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/cd5477b071518e27e5d8155f1ef606f341311484/src/centos-stream/10/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:dd373f6a32afe4f1abfe110aaae67fc2d5816c999834743e97070bf7a4dda19e",
-                  "size": 736059123
+                  "digest": "sha256:3934691333e769a68d80a70e4d36d8951bb813f1f31ec3b341ca39f000b79b6b",
+                  "size": 736204992
                 },
                 {
-                  "digest": "sha256:cf85b0450ce63491897ef00d59e6d400ca99546bbaaca311d55929ab48f26786",
-                  "size": 67161189
+                  "digest": "sha256:5416526b8ffc2cb5116b61b4a305b3292319f24046e1ae0c0ced8fda72531bbd",
+                  "size": 67185386
                 }
               ]
             }
@@ -7634,33 +7707,33 @@
               "simpleTags": [
                 "centos-stream-10-helix-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:231555f667b46c3760ea953013de7e79d6a1df67100de8a530b975b9c30c4d02",
-              "baseImageDigest": "quay.io/centos/centos@sha256:b042adb7687b322f80765277b552dcdd9c5f98bd3ca64e2f46175d2ae55fc82b",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:9dc466869d1cf0d05fc791685def13f323c79d941d29320fb9096618d7bde9ab",
+              "baseImageDigest": "quay.io/centos/centos@sha256:abf577fce5826c48210096f341287db694188426dcc0f8b68a02d0d96b936d33",
               "osType": "Linux",
               "osVersion": "centos-stream10",
               "architecture": "amd64",
-              "created": "2026-11-25T04:06:26.608306Z",
+              "created": "2026-12-01T04:29:20.2052255Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/268fe29b6ed8e993e5a5154ea533bf8c70b1a924/src/centos-stream/10/helix/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:a817dd4c013ef0249bd80096506a4cdc3c6ebf3a10a29b218dfc92cd68ee1af2",
-                  "size": 22075114
+                  "digest": "sha256:87fc066b337aa5d3a82332062134423c697a2693743960540029a7a4e650440d",
+                  "size": 22138526
                 },
                 {
-                  "digest": "sha256:6ff567c1cf1238ea66bfcf883969a3deb98ce4348bb3ae309036e06b3b8776bd",
-                  "size": 4013933
+                  "digest": "sha256:7d271335b417a8982be63fdc8ce2590cc5df5c38ac8b9603372574b1d2fb076a",
+                  "size": 4013870
                 },
                 {
-                  "digest": "sha256:dad0dfa4170e94cf3b082ac04ba89286d44329a8c37772eed6dd6457141f1d33",
+                  "digest": "sha256:89841f18b6c9a871fa02b7171bf5682d121709a5bad8a6e6fa8e1d5ed12251bc",
                   "size": 1331
                 },
                 {
-                  "digest": "sha256:781d9517972415b254a485c753b012b0cb679b3279c896d640b58cf0f981c204",
-                  "size": 462734289
+                  "digest": "sha256:110a4b8cdbb7e4c18daf8c940dfda19be3ffb6ba0e8d7fc466827a67b8f3abc0",
+                  "size": 462798365
                 },
                 {
-                  "digest": "sha256:cf85b0450ce63491897ef00d59e6d400ca99546bbaaca311d55929ab48f26786",
-                  "size": 67161189
+                  "digest": "sha256:5416526b8ffc2cb5116b61b4a305b3292319f24046e1ae0c0ced8fda72531bbd",
+                  "size": 67185386
                 }
               ]
             }
@@ -7673,33 +7746,33 @@
               "simpleTags": [
                 "centos-stream-10-helix-arm64v8"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:f57c6ceafd9621aa6caf7cbce4f29b9395ef15982b541879537c51fa39150633",
-              "baseImageDigest": "quay.io/centos/centos@sha256:b042adb7687b322f80765277b552dcdd9c5f98bd3ca64e2f46175d2ae55fc82b",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:93b9976d0604b4b68bb3bc9f3bbe408560da8ac990709cb588911cfbacba21d9",
+              "baseImageDigest": "quay.io/centos/centos@sha256:abf577fce5826c48210096f341287db694188426dcc0f8b68a02d0d96b936d33",
               "osType": "Linux",
               "osVersion": "centos-stream10",
               "architecture": "arm64",
-              "created": "2026-11-25T03:53:05.1902199Z",
+              "created": "2026-12-01T04:23:04.9370306Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/268fe29b6ed8e993e5a5154ea533bf8c70b1a924/src/centos-stream/10/helix/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:49a8c648329e5f67311e16db9c2e75ffc49ceef647a15360a5245c05506a5562",
-                  "size": 22615471
+                  "digest": "sha256:5ecc671c25f6053e19d49125696fbe765efa2116b0c19b281b5d1c7a05ba0996",
+                  "size": 22676112
                 },
                 {
-                  "digest": "sha256:f99d4be58396f29a4ce3ffcfdad0ebe9413a2c3baf7994d35f2d3065babd448b",
-                  "size": 4105344
+                  "digest": "sha256:dbb44f5973ce0245abaf93ab5bb1d71905251ae8daaaa00f644b95a04113694f",
+                  "size": 4105177
                 },
                 {
-                  "digest": "sha256:e641b4fdc5e18ec840d5bf6ddcffa91ef7171064eba92f71e1b6d0be5fc4034f",
+                  "digest": "sha256:d051a7816bc427b680744993364c2eca70d7b5e55cc3f46cabd532d0d848ee04",
                   "size": 1679
                 },
                 {
-                  "digest": "sha256:3e26896f2232dc44bf9ef836b80939ce64084dfe1926efb3b7b2fab6b05c65d3",
-                  "size": 447975375
+                  "digest": "sha256:8ce8584987dff73bf78f6c987d65241f1008184f1b8ae518a02143b3287f4116",
+                  "size": 447929073
                 },
                 {
-                  "digest": "sha256:3be94d4527dc2b81c2707adcbfcd887e5c70e41c1146b0e765cc953c83c0cb45",
-                  "size": 64929021
+                  "digest": "sha256:d0343a1d1e3e9fb2758ac5fe681f51d51ea27c76f382423ef055665d7f733aea",
+                  "size": 64928015
                 }
               ]
             }
@@ -7714,21 +7787,21 @@
                 "centos-stream-9-amd64",
                 "centos-stream9"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:1df74e4525e65926f43c813a3980478191f0cc8677d05e1568e840d112e5b444",
-              "baseImageDigest": "quay.io/centos/centos@sha256:b76d33c9df2e709b3a2d81ed2913c9deee814a9aabba16a57226b3a9fbea6d84",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:118c02c674b218299a48c516249aa5ec5462ac0cac491900ff1693cc3e5297d6",
+              "baseImageDigest": "quay.io/centos/centos@sha256:11518b98d8191980149b4dbcfa32a58d220e2aae07837cc8e4186be19cb0c0d2",
               "osType": "Linux",
               "osVersion": "centos-stream9",
               "architecture": "amd64",
-              "created": "2026-11-25T03:54:29.916869Z",
+              "created": "2026-12-01T04:29:37.0035464Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/c788df6b90eb6594bcecf4cbd620470043744006/src/centos-stream/9/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:56e0fea0bcc09dcea7f3d61f01e864b084a8f03f202f15414e33688e8e946f77",
-                  "size": 907293302
+                  "digest": "sha256:5e33fdee1b181486e9ba7e1e22ea5ea4faaf16854e8b8f47c4b121835e8cd367",
+                  "size": 907510664
                 },
                 {
-                  "digest": "sha256:995192fd3968a6ec66f2a6e994f1e80c05cebb5f78a78da90c142a16b65f8c39",
-                  "size": 66571411
+                  "digest": "sha256:e852be195f30820505187d0bdf3d4525288b215995daeb4a65c50da452b0918d",
+                  "size": 66587555
                 }
               ]
             }
@@ -7743,37 +7816,37 @@
                 "centos-stream-9-helix-amd64",
                 "centos-stream9-helix"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:d043c29d209721274bd2b19038d125a19e237b073c7ad86577b7c2217d59ecd9",
-              "baseImageDigest": "quay.io/centos/centos@sha256:b76d33c9df2e709b3a2d81ed2913c9deee814a9aabba16a57226b3a9fbea6d84",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:35238801d6b4d0db57634c311a9d02cf96f0561c48f2d9a29bda8af5bf1864ab",
+              "baseImageDigest": "quay.io/centos/centos@sha256:11518b98d8191980149b4dbcfa32a58d220e2aae07837cc8e4186be19cb0c0d2",
               "osType": "Linux",
               "osVersion": "centos-stream9",
               "architecture": "amd64",
-              "created": "2026-11-25T03:53:42.2638007Z",
+              "created": "2026-12-01T04:43:05.9535639Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/268fe29b6ed8e993e5a5154ea533bf8c70b1a924/src/centos-stream/9/helix/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:8370ace32479ebb4f5d1455b28c1e97bbf15c0893cef493443074baf420b65df",
-                  "size": 34887531
+                  "digest": "sha256:8c0b184681a84d97bfb644d4047b866a71cf2b7e01e6bfe08fe82533197b29d0",
+                  "size": 34894716
                 },
                 {
                   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
                   "size": 32
                 },
                 {
-                  "digest": "sha256:2ca80675110e5987ee40904daeb8e0f882670ec367d464c47ed4e0230b35303f",
-                  "size": 1331
+                  "digest": "sha256:654e4852fb1f5b3836278c67933fe68e47848e6ec5d5ba2fc67750ee224a38b9",
+                  "size": 1332
                 },
                 {
-                  "digest": "sha256:b57d7e12bb0b049df8dbc3141968265e4dcf1996fba71a7db2b8fbe60b6e71c9",
+                  "digest": "sha256:f8a52d1dc02d3d18c2ef836b22a37183f54352d147dec5ed204d8f5440318938",
                   "size": 152
                 },
                 {
-                  "digest": "sha256:b9fbe8eb4d0d4e6f7528727502a32be884a64e5a00c380e2a4b758ed50563851",
-                  "size": 274564084
+                  "digest": "sha256:2413a919410ee990c74571a7aee321e6dc9f4b20a1f133fcbc813008b8727cf5",
+                  "size": 274870900
                 },
                 {
-                  "digest": "sha256:995192fd3968a6ec66f2a6e994f1e80c05cebb5f78a78da90c142a16b65f8c39",
-                  "size": 66571411
+                  "digest": "sha256:e852be195f30820505187d0bdf3d4525288b215995daeb4a65c50da452b0918d",
+                  "size": 66587555
                 }
               ]
             }
@@ -7788,41 +7861,41 @@
                 "centos-stream-9-mlnet-helix-amd64",
                 "centos-stream9-mlnet-helix"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:b79fa43410de3d833e3087e7f6b6bd5466f6a054f3bfb19484641f8eabbac920",
-              "baseImageDigest": "quay.io/centos/centos@sha256:b76d33c9df2e709b3a2d81ed2913c9deee814a9aabba16a57226b3a9fbea6d84",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:3e66d69083d5a36d58cfb02c3aa00dbf97890c420d8ae2c9d93cb3cfa545ad23",
+              "baseImageDigest": "quay.io/centos/centos@sha256:11518b98d8191980149b4dbcfa32a58d220e2aae07837cc8e4186be19cb0c0d2",
               "osType": "Linux",
               "osVersion": "centos-stream9",
               "architecture": "amd64",
-              "created": "2026-11-25T03:52:20.1677067Z",
+              "created": "2026-12-01T04:47:02.8065227Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/268fe29b6ed8e993e5a5154ea533bf8c70b1a924/src/centos-stream/9/mlnet/helix/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:38a2b3d3be393181f5ab955bffa21bce621269e34c05f043788ad53bf8a3661f",
-                  "size": 34906950
+                  "digest": "sha256:084ae0a3b043e80b716dd535837c6d7ba6f0fdb9ee16c2a9489cea2e4853bcc8",
+                  "size": 34893046
                 },
                 {
                   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
                   "size": 32
                 },
                 {
-                  "digest": "sha256:8fd82770cec719a85aaf912a53081917cd2acf44f81593e0d44e83e27142a2ed",
-                  "size": 2005
+                  "digest": "sha256:ce843baff66f060f906de20732382ff6f879f0634b5d1482772a88bd25d5c6e4",
+                  "size": 2008
                 },
                 {
-                  "digest": "sha256:84a518f70d17c827dcd156092a4d3e72d871a30c96c04daca10e60bf8db096f0",
-                  "size": 152
+                  "digest": "sha256:f08a9a1c12b7282c4409db9c20003188dc785031c06edb41b0c1378e07efd739",
+                  "size": 153
                 },
                 {
-                  "digest": "sha256:0f860d9e6a9b759b2c188988fcc6e0ec36dd9b9e9ac19d7af3258371b650d9b1",
-                  "size": 290739
+                  "digest": "sha256:82c802097e6257d7c47273c4d33280e92bf535848c46e903a8a8c86edfa920f9",
+                  "size": 290734
                 },
                 {
-                  "digest": "sha256:fb5b4f3b6b8e3172757f66aa7139a466a9668a2ff5f0039db3df1f775bafbf35",
-                  "size": 709634410
+                  "digest": "sha256:e5e50f50fc994c4e4bc834c72a59d0a267c838d7a92ebff8f864314a43469151",
+                  "size": 709798360
                 },
                 {
-                  "digest": "sha256:995192fd3968a6ec66f2a6e994f1e80c05cebb5f78a78da90c142a16b65f8c39",
-                  "size": 66571411
+                  "digest": "sha256:e852be195f30820505187d0bdf3d4525288b215995daeb4a65c50da452b0918d",
+                  "size": 66587555
                 }
               ]
             }
@@ -11397,79 +11470,6 @@
                 {
                   "digest": "sha256:0938cf51b672b81c9804d1d5f0c57031c931f41b279270e84820c63642d6a3bd",
                   "size": 1523059351
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "productVersion": "10.0",
-          "platforms": [
-            {
-              "dockerfile": "src/ubuntu/24.04/net10.0/sdk-electron/amd64/Dockerfile",
-              "simpleTags": [
-                "ubuntu-24.04-net10.0-sdk-electron-amd64",
-                "ubuntu-24.04-net10.0-vscode-csharp-amd64"
-              ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:1d9be2ecad0ab0b1189d9b92af922dbbb5478f742d35fdf7411625803c9f804f",
-              "baseImageDigest": "mcr.microsoft.com/dotnet/sdk@sha256:8c6edfb26c85153f236d26efebd9ad349aec403583f343f201ee67838b23658d",
-              "osType": "Linux",
-              "osVersion": "noble",
-              "architecture": "amd64",
-              "created": "2026-11-23T20:24:57.2779019Z",
-              "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/29108f07237ae93a3fc9faee9b05359d87eab42b/src/ubuntu/24.04/net10.0/sdk-electron/amd64/Dockerfile",
-              "layers": [
-                {
-                  "digest": "sha256:5097cabdc9809d7b3400bc7563c9a84b5a49f9f994018f044f905ff27010dc15",
-                  "size": 141515427
-                },
-                {
-                  "digest": "sha256:08a61e7a17778e226a36722dc67520e781e63e207d424f09bd2ba8015ea065a7",
-                  "size": 1290
-                },
-                {
-                  "digest": "sha256:a629e3e656787de006876a6232769d5769cf72026912605d3853d9623d4d3a49",
-                  "size": 18034031
-                },
-                {
-                  "digest": "sha256:afa2db01cd042d750d662070e1e19c66b5bd1bf8993b7593b40f9c0b6e5ec643",
-                  "size": 534
-                },
-                {
-                  "digest": "sha256:800232ebc0dbf2b71b5af8fa525ea43381dcd031b91242d38e8a9754b215a440",
-                  "size": 18521822
-                },
-                {
-                  "digest": "sha256:29aed2355470dc5b1f42e8215cefb4a56670e12dcdcd2fe3dc30878d05681549",
-                  "size": 192528693
-                },
-                {
-                  "digest": "sha256:3a7f911e6721441d2e026e23cb41bc3995930ba46ac561d843c2a77cf613df9a",
-                  "size": 23841682
-                },
-                {
-                  "digest": "sha256:a686b46158b9a6f20bf4261c9844ac6dd63820dbb8f1da04185a3efbc4ce5fb2",
-                  "size": 12764978
-                },
-                {
-                  "digest": "sha256:284415d0a19c858eb3f4b0383bb136d6583e37e8549dc2291855c3664937243f",
-                  "size": 153
-                },
-                {
-                  "digest": "sha256:09eb790fe043f90296c83ab3261fb267117e7a97af841db372fde2ffaf709d94",
-                  "size": 36626896
-                },
-                {
-                  "digest": "sha256:144d69bcdcfa54ab102f761361cfd684f90cc640d6e46ba3b97fc3f8e62a4207",
-                  "size": 3563
-                },
-                {
-                  "digest": "sha256:32c022ca0fbb5a4fdaebacccac5b548638df7fa515288017656e56f725cd8626",
-                  "size": 16778092
-                },
-                {
-                  "digest": "sha256:19d292854cf751169739546b2f3b4a832464be71f81500614c8736c2b78a23e3",
-                  "size": 30653073
                 }
               ]
             }
