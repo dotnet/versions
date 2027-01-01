@@ -5,73 +5,39 @@
       "repo": "dotnet-buildtools/prereqs",
       "images": [
         {
-          "productVersion": "10.0",
           "platforms": [
             {
-              "dockerfile": "src/ubuntu/24.04/net10.0/sdk-electron/amd64/Dockerfile",
+              "dockerfile": "src/alpine/3.24/helix/Dockerfile",
               "simpleTags": [
-                "ubuntu-24.04-net10.0-sdk-electron-amd64",
-                "ubuntu-24.04-net10.0-vscode-csharp-amd64"
+                "alpine-3.24-helix-arm64v8"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:7d28fe014d1643710a521a28d4bd735599bc55759f3646b27073c3604c4dd9ab",
-              "baseImageDigest": "mcr.microsoft.com/dotnet/sdk@sha256:8e275ae10c1e25bad09a33afd15ae38a96fb8c7b7183b3a158a35d58e4dd46da",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:6648e1986bb0240edb4ee4f3146e04598eca0c36ce7b8893652147e278c78c27",
+              "baseImageDigest": "library/alpine@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf",
               "osType": "Linux",
-              "osVersion": "noble",
-              "architecture": "amd64",
-              "created": "2026-12-15T07:54:49.5015861Z",
-              "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/29108f07237ae93a3fc9faee9b05359d87eab42b/src/ubuntu/24.04/net10.0/sdk-electron/amd64/Dockerfile",
+              "osVersion": "alpine3.24",
+              "architecture": "arm64",
+              "created": "2026-12-15T05:17:21.793292Z",
+              "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/0715bc0c54f24bfa7c80cbd07398e945927f6799/src/alpine/3.24/helix/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:c340498cb3b9b058a10b219d9327e4efed010e7e79c70c9aa5ed2aa080fa64f1",
-                  "size": 141529385
+                  "digest": "sha256:f0f1a8e1176de7f88dd98ed45ec507f30883bbecc51d58b80a00a8eef662faeb",
+                  "size": 17845543
                 },
                 {
-                  "digest": "sha256:659816ca007e292cfad88c2a8fea2d352618f6e5b3add68713da45c5c049aef5",
-                  "size": 1288
+                  "digest": "sha256:6b7546f8b222ae5e666d280116758ac1fbc2f851789d92dd97f3b4855be6d4e7",
+                  "size": 4264409
                 },
                 {
-                  "digest": "sha256:c0d219d0cd7e8befdd4b3ecb37e0781fa833b1302242b74ea1887ec3ec94a1e1",
-                  "size": 18024801
+                  "digest": "sha256:9d915d0ef6bb247f2508f731c61931570cd7456812143397397164531e874976",
+                  "size": 1059
                 },
                 {
-                  "digest": "sha256:53162ee7d9b269fdf90ca52e8fae4d696d2fa0740a6ca16ce2fa8a861f244ddf",
-                  "size": 538
+                  "digest": "sha256:1c182706daf84d54380d4013c8b2c8ba0f7e583a860096ce0953b614b6e8c2e1",
+                  "size": 170912285
                 },
                 {
-                  "digest": "sha256:d84edb6b2fecf7cc35e60ebb4ebb99201f82fbd4b551d06cc0a28e007c41a2b4",
-                  "size": 18524617
-                },
-                {
-                  "digest": "sha256:ffe51ef929f3b296951d27f02e0c1ad5981193af0bf81b7045619875f406d5fb",
-                  "size": 192530235
-                },
-                {
-                  "digest": "sha256:80ea6da2ad764753c2c0d934d187b64752843e7f458ea447ff0d8a3fbdf425c1",
-                  "size": 23856737
-                },
-                {
-                  "digest": "sha256:912bf0858636f91c54d42f05e08e01daa23fb2df820e809c9c500c06afc9a965",
-                  "size": 12781560
-                },
-                {
-                  "digest": "sha256:e0989b93c98c46814f2de4a3015455f056b3407a9c521eb474852eac409bd33b",
-                  "size": 153
-                },
-                {
-                  "digest": "sha256:e21e95535dc6def81108bab80e8cf9a52fb7a99c76e16ad9806d5f8df7b2c363",
-                  "size": 36646473
-                },
-                {
-                  "digest": "sha256:d5982972ba7097254400ff6cc1e051602570bcc22d54e99c695a2301208df245",
-                  "size": 3562
-                },
-                {
-                  "digest": "sha256:d2abb278eae8570e77fb16621cc31e11a24d550cadadce1592c60b739ab83d63",
-                  "size": 16756009
-                },
-                {
-                  "digest": "sha256:973cd1c1109b3f09e66de7df94ff94586a69c1363c6fa3ceee2dc99f975cdd55",
-                  "size": 29795825
+                  "digest": "sha256:b90627b8f4292fd3cb63f0f27f0b11c37f04ba88ef3b78d4948ea0ace18c85e9",
+                  "size": 4190595
                 }
               ]
             }
@@ -85,69 +51,69 @@
               "simpleTags": [
                 "ubuntu-26.04-net10.0-sdk-electron-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:f631f142f10a72215c016a5bb86bc7b3347874d0db79ffdbcd5bc0b4e6db20a8",
-              "baseImageDigest": "mcr.microsoft.com/dotnet/sdk@sha256:825d585ec4050d57b672947fb76ecd299c780d65142daada24b20b13cbadcca3",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:757b2da8eff2e14e490a48b991c685f597ac85a4e77a0c466bba819118b39813",
+              "baseImageDigest": "mcr.microsoft.com/dotnet/sdk@sha256:2f692499d06717e99ff5015fa81fb7b62850abcff58bb3934f453d1c3c300995",
               "osType": "Linux",
               "osVersion": "resolute",
               "architecture": "amd64",
-              "created": "2026-12-15T08:29:53.8750651Z",
+              "created": "2027-01-01T08:54:04.0717408Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/29108f07237ae93a3fc9faee9b05359d87eab42b/src/ubuntu/26.04/net10.0/sdk-electron/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:96d2d7f34c445d54d669f8f7916c65051227e434cf2daa99031b784f8f477891",
-                  "size": 175098367
+                  "digest": "sha256:cbdc0da2a0e33662b079949e4bfaa4f0f0919cd8a348ef9b2a9b40b3d93ff3b5",
+                  "size": 175099624
                 },
                 {
-                  "digest": "sha256:3ec10a83b2eab58c66e94e328ff259e23a5e257ccde508f88b811a7c8979f079",
-                  "size": 1294
+                  "digest": "sha256:d663176adfa6bdf90e1314a08d6a24fbd84212b477f485c93e54a52f3732b66b",
+                  "size": 1293
                 },
                 {
-                  "digest": "sha256:90a41a7bc793c649dbc633344a88adab046f95cffb602c80127b2f152f93e5e7",
-                  "size": 18024923
+                  "digest": "sha256:7ac3574615ac7ab5d2dfb0a83b0f9f6ed55798ed9be582bd1fce4ba3963afcf7",
+                  "size": 18024884
                 },
                 {
-                  "digest": "sha256:1997696d7f54ef2ae732d6fbda123fa20329519e385265e4288c2fe13dc63f22",
-                  "size": 532
+                  "digest": "sha256:3ca5396244ee62e16c29e69ead96d23e1dbdbecf9b1e4e2b7ce96af64fc91d6b",
+                  "size": 531
                 },
                 {
-                  "digest": "sha256:478c5a8e0f2b1204999c7ca4ec89252adea7e99cc26dc7edbcc7a2d6328d8008",
+                  "digest": "sha256:201e924f93c539f8169ac8ba494799772639c43af91599e3c2e69a7f4f2fdecd",
                   "size": 18524617
                 },
                 {
-                  "digest": "sha256:6f24b45d4c1f9ac0064da56753199bdfec9db55fbd6a6219c6d6c7f8c166477a",
-                  "size": 192530248
+                  "digest": "sha256:6870f8cbd9de96f68210e455f7971e0c0cf055c134a173ede07aa41057fc087a",
+                  "size": 192530255
                 },
                 {
-                  "digest": "sha256:7689b511d33aac2636317166f064873c210ba4e519402dc40ced254c122690d6",
-                  "size": 31300372
+                  "digest": "sha256:d88b66e541d4d05fc6dded9df25ca8a358067b74e5ba96f7ec2f32117f2fa350",
+                  "size": 28813953
                 },
                 {
-                  "digest": "sha256:7380813faa8fcb0d5702e9f6786c7e0820236aa34eb3db67b41147a1d032eadd",
-                  "size": 12781568
+                  "digest": "sha256:7469b5ad3915c09b36435df861e9c1b74550aecc4fa691444761d902907032eb",
+                  "size": 12781546
                 },
                 {
-                  "digest": "sha256:7cf3ebbda4d20fa544da1a13f58c343c811d6dd0b1b6e268327155c9ddcfd73d",
+                  "digest": "sha256:bf89325856981abe42928982e621641641f1796bea672b3f8ca0456f97757b14",
                   "size": 153
                 },
                 {
-                  "digest": "sha256:32d66e82e503ae74288ee460e5062093098590b1e5f825d1c8c49a52ae6340db",
-                  "size": 36646447
+                  "digest": "sha256:0d78cb0ef47d1a58e2a844c1e49e1ba6f6e087b43a2d3c8fb5a0418c65a20b34",
+                  "size": 36646483
                 },
                 {
-                  "digest": "sha256:00cfb4e9572f4382e946850c466f7995af27d93667433b078e96e61e8a28d50d",
-                  "size": 3561
+                  "digest": "sha256:fabeae13e79bb76abea3fbe1f708f83f43ddcfcaaab8c2e9f8a14781fa6a1543",
+                  "size": 3554
                 },
                 {
-                  "digest": "sha256:2d7044828ca7df0f0e765cf3c5c8c573476c7378b53a4926878feff22982f408",
-                  "size": 20744685
+                  "digest": "sha256:06f1eb4a60a6fb94a0c66025dbc6fdfd477818689371e428bdd6620433bc5efa",
+                  "size": 17762562
                 },
                 {
-                  "digest": "sha256:061e132f606220c8d42ae98242ab863bbc69f6f6c8c843fe203da74664d22264",
-                  "size": 407
+                  "digest": "sha256:e8a1b793ad64b23dd99457461830865b59f761f1544801d65af7dab4a5650ebe",
+                  "size": 394
                 },
                 {
-                  "digest": "sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f",
-                  "size": 42167406
+                  "digest": "sha256:7347f6f3f377028b300ecfc48d7370ee211d9abbd4516d96792bfbb592fddfe1",
+                  "size": 42197472
                 }
               ]
             }
@@ -160,29 +126,29 @@
               "simpleTags": [
                 "almalinux-10-helix-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:6042749927ba19ff228271c7fcde5c000bfbc8df0c0fe7fe5707070ad7bed8b7",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:66ba0df08779a83c30c0a00ff501131bbea38802339a2e4ae8d5f6137efe35da",
               "baseImageDigest": "library/almalinux@sha256:ccf217024b3d5e268cc208d1edb384a1edee6359370cf6ea1ecbc42254e57375",
               "osType": "Linux",
               "osVersion": "almalinux10",
               "architecture": "amd64",
-              "created": "2026-12-15T08:41:56.2663776Z",
+              "created": "2027-01-01T07:35:02.0183381Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/2e675205d229ed1b74293be00365ab07c06fe0e3/src/almalinux/10/helix/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:d47d20930896eb250dbdc4e99022b07be37ec49714800ecc88425d094bd519de",
-                  "size": 22337908
+                  "digest": "sha256:5a1fbf41920cf7dfd149e85430bb4ff6f657c24d752db5edbb207398606ab3f8",
+                  "size": 22338528
                 },
                 {
-                  "digest": "sha256:f9334b0d372f81a1df822418cb84d64322876e6bd3799f161d7359879f12594e",
+                  "digest": "sha256:16e96bb363328a6cb47106768b21d9e26bf697a544b6f5adf95b042896f98188",
                   "size": 4013985
                 },
                 {
-                  "digest": "sha256:07724f2abfed91ec599732993a58872b3400802a18b284529f8abd38729a5ab0",
-                  "size": 1390
+                  "digest": "sha256:77d3572b7e63790945ddcf1572af2b86ab125f72b50eae41375e83905ee9a7f2",
+                  "size": 1392
                 },
                 {
-                  "digest": "sha256:eb6481dd38e5c7fd94cfc77804755e6469ae0264a76d242260edee3681fddc9b",
-                  "size": 129591018
+                  "digest": "sha256:b64f28360ea3c72fcfad3204b3dfc3961a8e10933af69e167adf4c2aec97eb8f",
+                  "size": 140541394
                 },
                 {
                   "digest": "sha256:f7eb2ddfe716bbe5a789e107fd8eb761cff0982c7444fc8f71ff2bd32513a061",
@@ -195,17 +161,17 @@
               "simpleTags": [
                 "almalinux-10-source-build-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:b5f70eec6ef84b46f9cfb46e93fd2c234829730fbb20733011392537a0594452",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:28d3b62b0d2449c7af9b7c9804ea5d9a68a3b7b6cd80fb7f091df0b6984803a3",
               "baseImageDigest": "library/almalinux@sha256:ccf217024b3d5e268cc208d1edb384a1edee6359370cf6ea1ecbc42254e57375",
               "osType": "Linux",
               "osVersion": "almalinux10",
               "architecture": "amd64",
-              "created": "2026-12-15T05:45:41.2715936Z",
+              "created": "2027-01-01T09:09:44.3370556Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/c788df6b90eb6594bcecf4cbd620470043744006/src/almalinux/10/source-build/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:a1394fefd4da54d7b24146a499408e7b795fbd5572643f6cb57192cbe6c16972",
-                  "size": 469697520
+                  "digest": "sha256:0575e31e5d17ec7f4315de53cbf3c14ce7ed19ec75a2882db1e38660ff180fd9",
+                  "size": 480642776
                 },
                 {
                   "digest": "sha256:f7eb2ddfe716bbe5a789e107fd8eb761cff0982c7444fc8f71ff2bd32513a061",
@@ -222,29 +188,29 @@
               "simpleTags": [
                 "almalinux-9-helix-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:55e3926dace52938877fb376c0b508dc341b3d41878a362839cde180608f3b8d",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:0487aa4a8e7de704f660a6b4966cf158a042a975d2a0d9739a0d5100696a61a4",
               "baseImageDigest": "library/almalinux@sha256:02df05719ef287ebd0df0a1eedb9172a00bd70703aed7b25660e426b8e0d6047",
               "osType": "Linux",
               "osVersion": "almalinux9",
               "architecture": "amd64",
-              "created": "2026-12-15T08:42:06.9007071Z",
+              "created": "2027-01-01T09:07:30.2500481Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/268fe29b6ed8e993e5a5154ea533bf8c70b1a924/src/almalinux/9/helix/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:e0bfb48c40ed69c62d17dfb76083257b9d285b5c2b0f59a988c72536314954e1",
-                  "size": 18634915
+                  "digest": "sha256:0958ae64a47f8c174819e218085dfdff57b73bba80a2ce7862e7f54526d451b2",
+                  "size": 18634868
                 },
                 {
-                  "digest": "sha256:db9ad6eef7dfd56ef1fa17d5f10227fc08eb8e5cc42d1f45cfa81e6040e33373",
-                  "size": 7609660
+                  "digest": "sha256:6e152a1cb823cb3336827a66fba0b1a86acebbe8b952ca1f725ea8b31e4d505b",
+                  "size": 7609995
                 },
                 {
-                  "digest": "sha256:0fc6955cf4ccab5ceb26a59fb784a925a154ee5e2965e1e19172b88128fa83ca",
-                  "size": 1929
+                  "digest": "sha256:c6690cd6f488e915b3efa48a7ba40831f14c57ec9a245f432830e7dd1dd428d2",
+                  "size": 1927
                 },
                 {
-                  "digest": "sha256:f124b01c467eaea5ffd4828f22df3783aee0f84fc7e2794ee2f684cc8fa6d573",
-                  "size": 68114507
+                  "digest": "sha256:d5de7b482c1f909c8ba37796ae7b3ae4cbb3ffea2d74876a785be4b8b3d0cc23",
+                  "size": 71352818
                 },
                 {
                   "digest": "sha256:ef535f2a6c419bfc8c2a3ee1a899f3500431dc0b79f77f6aa1ef8426332bcd5f",
@@ -257,17 +223,17 @@
               "simpleTags": [
                 "almalinux-9-source-build-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:c0c4240781e6ea006af7d40ce483b4c34149e207947e5762843be4c1d5f7705f",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:c0be465fb1bd1ea2f1f0ccf902fcc057501496e2dc881969095a534a15fd9f2f",
               "baseImageDigest": "library/almalinux@sha256:02df05719ef287ebd0df0a1eedb9172a00bd70703aed7b25660e426b8e0d6047",
               "osType": "Linux",
               "osVersion": "almalinux9",
               "architecture": "amd64",
-              "created": "2026-12-15T08:46:58.7372152Z",
+              "created": "2027-01-01T09:09:09.0060984Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/c788df6b90eb6594bcecf4cbd620470043744006/src/almalinux/9/source-build/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:a69198c3ef838a13d1f6726615ba13f855a4284d2cc75d3a6f816cf0d515946d",
-                  "size": 496703646
+                  "digest": "sha256:d38056940a0e42061fdabb3feaa074c1f5fe0399dea57c5a63bd166981f16d2a",
+                  "size": 500063175
                 },
                 {
                   "digest": "sha256:ef535f2a6c419bfc8c2a3ee1a899f3500431dc0b79f77f6aa1ef8426332bcd5f",
@@ -437,69 +403,69 @@
               "simpleTags": [
                 "ubuntu-26.04-net11.0-vscode-csharp-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:4bb553e8f73b9f6393abacb2a486d10081e1dda625ded9273856ac1b3efe2f17",
-              "baseImageDigest": "mcr.microsoft.com/dotnet/sdk@sha256:6a14ece77c00a311b43289dd63ba7ae5aec70242374648fb9c32e629a1434f7d",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:306e2733e4a07341785cbf9781e2a455ea2639fd78e870d9cb6f0d9a73815c79",
+              "baseImageDigest": "mcr.microsoft.com/dotnet/sdk@sha256:d50f6bd1a60bcc7a16eb0ea542e5663a7ddba5308a35f106c53e5c4465873831",
               "osType": "Linux",
               "osVersion": "resolute",
               "architecture": "amd64",
-              "created": "2026-12-15T08:36:22.078776Z",
+              "created": "2027-01-01T08:56:45.7004896Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/51e376a6795cae92cd208f5c61448f648b8618af/src/ubuntu/26.04/net11.0/vscode-csharp/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:7f50e6e14a9fb5a47fe4bb43826b9188dfc8ce550c3920f6d78ad508604d6475",
-                  "size": 175098308
+                  "digest": "sha256:faaac27045902a013c27cabebf5a6d02ae44fe8e696d4e5e2d9d91bdde505ef1",
+                  "size": 175099482
                 },
                 {
-                  "digest": "sha256:95787b2d76cd0e23892f8fb55f7d75a2dff1b4314eb2a2afe4a6a396499ace7d",
+                  "digest": "sha256:a2f63abf013aaa9c13af518659b50a560331d8962fdbe7ce36f17d8686ad6705",
                   "size": 1293
                 },
                 {
-                  "digest": "sha256:0c1abf62a8883c3d34bff358bb6c8acf79f20ea48389309f9c91f1c3270011be",
-                  "size": 19707054
+                  "digest": "sha256:1890d1bebf1257434fc0318ef9a69aef81f173748b8415b34dfc791b2cd6b4dd",
+                  "size": 19707216
                 },
                 {
-                  "digest": "sha256:36ab50ad285b7508fffba04b9b9e947880e71c24e6611021150ae457a9900fa1",
-                  "size": 2569
+                  "digest": "sha256:1b59b358f7f0b9dd774de2a9c382353df37b66bc625000d99dc76fbd4afa33b5",
+                  "size": 2565
                 },
                 {
-                  "digest": "sha256:2350a93c20a2fa62412e2f225903eb11acacea7d72d072278b6147115a54d4da",
+                  "digest": "sha256:60f182ac3dd06051edf918bca52476f53ac948b0174659f0ad7c85cfaf7e3f72",
                   "size": 20781896
                 },
                 {
-                  "digest": "sha256:aae6938add132ba4f689cf0509b36211f01d265ce1654262680b66cf386a6f10",
-                  "size": 159765442
+                  "digest": "sha256:fa0762254c4624af2f3df54ed8d6a52d34d39fab2289e5eabbcdb632c387235a",
+                  "size": 159765422
                 },
                 {
-                  "digest": "sha256:445070feb9fe77e1417ed9f0175ac6708fdc20c24f3e3e36a82d5d6f5f258c2c",
-                  "size": 31300790
+                  "digest": "sha256:1be9120839c1bfc6ce9061297276f760aad30bed669cf19461bd2297728b67f2",
+                  "size": 28814036
                 },
                 {
-                  "digest": "sha256:9b3aaa5aad2a83c0ebc648819c372a26d6fbed23213c6427807bad047b0dfb9b",
-                  "size": 12886311
+                  "digest": "sha256:1376a16a71e0b3d03991a983cb89355cea15bc9560ab6b5c9e97593b9932f007",
+                  "size": 12886317
                 },
                 {
-                  "digest": "sha256:c0b32bd8442169a5554efed63f99a472261a346101aeaf0a6dcaaada05d8c9b3",
+                  "digest": "sha256:38440531356d29b8c7e1475a5a8e2f58e6ab2ac391d00fa4999de76ca107319d",
                   "size": 153
                 },
                 {
-                  "digest": "sha256:67ef83ec334acfc548d5a598c7e4c1c8fd6c2e83561744a86d5ce71912ce9961",
-                  "size": 37899191
+                  "digest": "sha256:5492f82fbf9b8d732372e06a0a26aebc888fa26ab333efe7e88a0424b320c3d6",
+                  "size": 37899195
                 },
                 {
-                  "digest": "sha256:f7cb1e1d75528a88e4fa33e00062067e7c363287a9d1bda7e8dba43fb3b22dfd",
-                  "size": 3558
+                  "digest": "sha256:4f0fc1446c379621c9486cd6965b7d0596a17c2c43cf3c1c828ac0de4b80eb24",
+                  "size": 3557
                 },
                 {
-                  "digest": "sha256:5462866efafa1ce7bdb06a9584438f9e56225e134093e85b160d71710ad1147d",
-                  "size": 20744607
+                  "digest": "sha256:829520fdec0b11da8c335557c177916536e9688f1565bb484a1aadebb3a2c017",
+                  "size": 17762483
                 },
                 {
-                  "digest": "sha256:061e132f606220c8d42ae98242ab863bbc69f6f6c8c843fe203da74664d22264",
-                  "size": 407
+                  "digest": "sha256:e8a1b793ad64b23dd99457461830865b59f761f1544801d65af7dab4a5650ebe",
+                  "size": 394
                 },
                 {
-                  "digest": "sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f",
-                  "size": 42167406
+                  "digest": "sha256:7347f6f3f377028b300ecfc48d7370ee211d9abbd4516d96792bfbb592fddfe1",
+                  "size": 42197472
                 }
               ]
             }
@@ -613,45 +579,6 @@
                 {
                   "digest": "sha256:65a28aac190acedef9641ef1fe0a534d87761f771c07944b54d40fcab2536913",
                   "size": 3267733
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "platforms": [
-            {
-              "dockerfile": "src/alpine/3.24/helix/Dockerfile",
-              "simpleTags": [
-                "alpine-3.24-helix-arm64v8"
-              ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:6648e1986bb0240edb4ee4f3146e04598eca0c36ce7b8893652147e278c78c27",
-              "baseImageDigest": "library/alpine@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf",
-              "osType": "Linux",
-              "osVersion": "alpine3.24",
-              "architecture": "arm64",
-              "created": "2026-12-15T05:17:21.793292Z",
-              "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/0715bc0c54f24bfa7c80cbd07398e945927f6799/src/alpine/3.24/helix/Dockerfile",
-              "layers": [
-                {
-                  "digest": "sha256:f0f1a8e1176de7f88dd98ed45ec507f30883bbecc51d58b80a00a8eef662faeb",
-                  "size": 17845543
-                },
-                {
-                  "digest": "sha256:6b7546f8b222ae5e666d280116758ac1fbc2f851789d92dd97f3b4855be6d4e7",
-                  "size": 4264409
-                },
-                {
-                  "digest": "sha256:9d915d0ef6bb247f2508f731c61931570cd7456812143397397164531e874976",
-                  "size": 1059
-                },
-                {
-                  "digest": "sha256:1c182706daf84d54380d4013c8b2c8ba0f7e583a860096ce0953b614b6e8c2e1",
-                  "size": 170912285
-                },
-                {
-                  "digest": "sha256:b90627b8f4292fd3cb63f0f27f0b11c37f04ba88ef3b78d4948ea0ace18c85e9",
-                  "size": 4190595
                 }
               ]
             }
@@ -910,17 +837,17 @@
               "simpleTags": [
                 "azurelinux-3.0-binlog-mcp-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:bedfe593d06a49ede73572eb0008938d987dd8ef43f077240daaf825bb666c2d",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:134153332683d5ca11a084db3b4b4da6a5a670aefc1050dac54284708c35e217",
               "baseImageDigest": "mcr.microsoft.com/dotnet/runtime@sha256:9b19daf196a7861ad1c5dae0b71e952375ec514b5988a58a5c4dfc1921acdaee",
               "osType": "Linux",
               "osVersion": "azurelinux3.0",
               "architecture": "amd64",
-              "created": "2026-12-15T05:16:43.2104496Z",
+              "created": "2027-01-01T05:15:58.9842034Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/f5ae429935449b0930b0e27b85568997f8ab13b4/src/azurelinux/3.0/binlog-mcp/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:de8aefe500e3286a33f2d5c970a79ccdf72f86517965f8cc15e65fae4288e7e0",
-                  "size": 36184894
+                  "digest": "sha256:b65a0660f7dee3e3a1b02edd00247b6bf9618a2934a68258e43cc3084644c4a8",
+                  "size": 36184897
                 },
                 {
                   "digest": "sha256:1ae49a47540dfaa70d261fecf48ae432211741e921347c2feed478c1571d01f6",
@@ -948,8 +875,8 @@
         },
         {
           "manifest": {
-            "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:193618c1a1ddd560d41186630ba0930459f80c7e9e2284f46e85dd4541a2f46f",
-            "created": "2026-12-15T09:58:37.5998819Z",
+            "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:ca7b347c47bb3bff7fb6426f9ef73200ed4b36a157ee9170b3777b3f793d1b91",
+            "created": "2027-01-01T10:26:48.5654549Z",
             "sharedTags": [
               "azurelinux3.0-docker-testrunner"
             ]
@@ -961,17 +888,17 @@
                 "azurelinux-3.0-docker-testrunner-amd64",
                 "azurelinux3.0-docker-testrunner-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:1b552e6c0110a37cc271014084447e5460f3daeb79ed383fc7d8790c255ea073",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:b7d389d85aa5434c1f42e1cc1d289ec3aaa427469fdd6cdcbbd431037d7c69ba",
               "baseImageDigest": "mcr.microsoft.com/azurelinux/base/core@sha256:3d80808f5246bec33b0ba1c13c11ae5639fb322520b4781a8ca8e061e3817cf9",
               "osType": "Linux",
               "osVersion": "azurelinux3.0",
               "architecture": "amd64",
-              "created": "2026-12-15T05:17:51.5407649Z",
+              "created": "2027-01-01T05:17:17.7584225Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/2eba9bb2156ba455b5664109640bb4114a09a135/src/azurelinux/3.0/docker-testrunner/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:723c32f56b6e539d8d6b87fcee72a6f260e7e87e4efa84cf70148935b161a80c",
-                  "size": 378932641
+                  "digest": "sha256:5b91bad57fb4facabffe79595a92586bb7692a8d763c1a176d0fb115a1bbabc6",
+                  "size": 382833808
                 },
                 {
                   "digest": "sha256:ddaaa6ebbf86b351d505320720ecb1d611256daf0e2f10d82fce204fcfbd6dcd",
@@ -985,17 +912,17 @@
                 "azurelinux-3.0-docker-testrunner-arm64v8",
                 "azurelinux3.0-docker-testrunner-arm64v8"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:00dde3d4047fb9b94ae5c981f4147b827846035be52fe9f607511e9f0ec023a6",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:8ee6fd20f6ea12629105d9695c5e58e4c5f9f5868d998f361607a0d04da4fdce",
               "baseImageDigest": "mcr.microsoft.com/azurelinux/base/core@sha256:3d80808f5246bec33b0ba1c13c11ae5639fb322520b4781a8ca8e061e3817cf9",
               "osType": "Linux",
               "osVersion": "azurelinux3.0",
               "architecture": "arm64",
-              "created": "2026-12-15T05:19:21.3479323Z",
+              "created": "2027-01-01T05:19:19.3384468Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/2eba9bb2156ba455b5664109640bb4114a09a135/src/azurelinux/3.0/docker-testrunner/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:59f90a1572ddb5f1f82e0466dbb1dcfa9bb066211066aa382210bbff1d2cdaf0",
-                  "size": 366188563
+                  "digest": "sha256:c5e9aa8cefc83ab07ba16692def0533bfcac7cc2fd80511cfbcb8978ed05e4f5",
+                  "size": 369592214
                 },
                 {
                   "digest": "sha256:dc0bea02b59541b94a963b014a14aab8ee9652a22b28b47c0287eae06290c9df",
@@ -1012,29 +939,29 @@
               "simpleTags": [
                 "azurelinux-3.0-helix-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:9b359715de67291a997454dd3fa00c4085aefce53fb1b6bd09830f7768a407c0",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:b3e7569d170e56177625a987d19b05a2a96e887ed94843ea1ccd9d63ff7b8073",
               "baseImageDigest": "mcr.microsoft.com/azurelinux/base/core@sha256:3d80808f5246bec33b0ba1c13c11ae5639fb322520b4781a8ca8e061e3817cf9",
               "osType": "Linux",
               "osVersion": "azurelinux3.0",
               "architecture": "amd64",
-              "created": "2026-12-15T05:31:44.8197229Z",
+              "created": "2027-01-01T05:23:37.6682522Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/268fe29b6ed8e993e5a5154ea533bf8c70b1a924/src/azurelinux/3.0/helix/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:f8b3068ac41e576dc6df3a68260d06d4c0ffc021e2d7d6a2d7e2013c5da4e94f",
-                  "size": 22250033
+                  "digest": "sha256:088ee240615bb985221252b73c47f2a43ca66252e1b979914344f71313d4051d",
+                  "size": 22250659
                 },
                 {
-                  "digest": "sha256:b3a063388b1ccd23312812c4f3d4278ec7e671bbe2293d094b9b23fb10b11bc3",
-                  "size": 3932672
+                  "digest": "sha256:610e94debaa326646feb8dca51a46014eb3ac09a5e24d55b0fc465e17f6900a8",
+                  "size": 3932782
                 },
                 {
-                  "digest": "sha256:5aa8857fb23d551fde0ee01cbb7adcc5ead0ccbb39f829a7a1a013f30cb94576",
-                  "size": 1268
+                  "digest": "sha256:6b6bb87fbe3596996851b6ca843c8090bc1e4a63eff1bce01d6fc7fea2d9cb4c",
+                  "size": 1267
                 },
                 {
-                  "digest": "sha256:34e8ad72903bab14eebcdc397fab77bbc7f6742ec35cb550ffae771521f8bf84",
-                  "size": 117996392
+                  "digest": "sha256:20ac8ce8ae47e2025de22a20c1abccde96f6de835f724b688aea47e5879a13e3",
+                  "size": 121083129
                 },
                 {
                   "digest": "sha256:ddaaa6ebbf86b351d505320720ecb1d611256daf0e2f10d82fce204fcfbd6dcd",
@@ -1180,29 +1107,29 @@
               "simpleTags": [
                 "azurelinux-3.0-net10.0-build-aot-test-nginx-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:382c805089e5ec40f5fff171550f6adad1fe2427b89b9dad14f2a148f145fcd5",
-              "baseImageDigest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:539a9689476e8a4433f55ee2e55400c30cc932eb39206fc745d2762647dc54dd",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:e14602323e89693f1d0490370ffde3424f30d95327d4ec922c4e21433bec61f4",
+              "baseImageDigest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:5f9436c3075d77ea245f97336810ba6920ad4dcd7f41039cbb39ffac7b7d99fe",
               "osType": "Linux",
               "osVersion": "azurelinux3.0",
               "architecture": "amd64",
-              "created": "2026-12-15T05:22:19.575091Z",
+              "created": "2027-01-01T05:19:44.6563751Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/eeb2e0a60b7dce8aa24aee288f7acbfd54f22070/src/azurelinux/3.0/net10.0/build-aot-test-nginx/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:d9f9d110147909a34aef0474c51b55447ac1b95bc11e78c8673899c5f35f320a",
-                  "size": 180
+                  "digest": "sha256:21f3d713fbe4f47fee0d0f2d79154adf0f4323dc20125316f94e5437b339223a",
+                  "size": 181
                 },
                 {
-                  "digest": "sha256:3a6a5cd942d8796c17dc5e0b205d0d1625cde6d35e4292eda60f6a049251b496",
-                  "size": 239385198
+                  "digest": "sha256:a80e5180c4ed09bf3db4bdb88bf89ec832a2ab414c429c079f84cdc16831bad5",
+                  "size": 239402968
                 },
                 {
-                  "digest": "sha256:4f8081aba4354348d8fc6028945b22a0d0f30d0efe99c706119dcf717beee97a",
-                  "size": 240018625
+                  "digest": "sha256:92930e1bc36fc4f7c3a11ffeb8cf7f31f2c4f749785403bb8ecd04fed739df47",
+                  "size": 240033949
                 },
                 {
-                  "digest": "sha256:fc06619383fde177efd97494749dbee66f522ab687c19d1af9e555caa041e17f",
-                  "size": 279212944
+                  "digest": "sha256:65894212e35b9375400946c6a693e5a5a1fcd894d2a92620cba2463a33a865b3",
+                  "size": 297912604
                 },
                 {
                   "digest": "sha256:ec7a99801f868c6bcfc73497b51dadce4bf769b88153d751e129a82961d6350b",
@@ -1227,21 +1154,21 @@
               "simpleTags": [
                 "azurelinux-3.0-net10.0-build-aot-test-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:539a9689476e8a4433f55ee2e55400c30cc932eb39206fc745d2762647dc54dd",
-              "baseImageDigest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:eebdd22cc28c34e9116de9f381ba374675ded92db21757d8c38ba4d136fec445",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:5f9436c3075d77ea245f97336810ba6920ad4dcd7f41039cbb39ffac7b7d99fe",
+              "baseImageDigest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:bb86345527839b2b8fd5d0561e4ba784b7ef408894ce429c509c9ddec90ccdd0",
               "osType": "Linux",
               "osVersion": "azurelinux3.0",
               "architecture": "amd64",
-              "created": "2026-12-15T05:21:04.099647Z",
+              "created": "2027-01-01T05:18:26.4867495Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/eeb2e0a60b7dce8aa24aee288f7acbfd54f22070/src/azurelinux/3.0/net10.0/build-aot-test/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:4f8081aba4354348d8fc6028945b22a0d0f30d0efe99c706119dcf717beee97a",
-                  "size": 240018625
+                  "digest": "sha256:92930e1bc36fc4f7c3a11ffeb8cf7f31f2c4f749785403bb8ecd04fed739df47",
+                  "size": 240033949
                 },
                 {
-                  "digest": "sha256:fc06619383fde177efd97494749dbee66f522ab687c19d1af9e555caa041e17f",
-                  "size": 279212944
+                  "digest": "sha256:65894212e35b9375400946c6a693e5a5a1fcd894d2a92620cba2463a33a865b3",
+                  "size": 297912604
                 },
                 {
                   "digest": "sha256:ec7a99801f868c6bcfc73497b51dadce4bf769b88153d751e129a82961d6350b",
@@ -1266,17 +1193,17 @@
               "simpleTags": [
                 "azurelinux-3.0-net10.0-build-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:eebdd22cc28c34e9116de9f381ba374675ded92db21757d8c38ba4d136fec445",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:bb86345527839b2b8fd5d0561e4ba784b7ef408894ce429c509c9ddec90ccdd0",
               "baseImageDigest": "mcr.microsoft.com/dotnet/runtime-deps@sha256:dd6d698edfd0eb8bb581be73df94f2bb52f06b9609d2ef7f6f17fac0cc8f17d0",
               "osType": "Linux",
               "osVersion": "azurelinux3.0",
               "architecture": "amd64",
-              "created": "2026-12-15T05:19:53.8358924Z",
+              "created": "2027-01-01T05:17:13.6711885Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/2eba9bb2156ba455b5664109640bb4114a09a135/src/azurelinux/3.0/net10.0/build/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:fc06619383fde177efd97494749dbee66f522ab687c19d1af9e555caa041e17f",
-                  "size": 279212944
+                  "digest": "sha256:65894212e35b9375400946c6a693e5a5a1fcd894d2a92620cba2463a33a865b3",
+                  "size": 297912604
                 },
                 {
                   "digest": "sha256:ec7a99801f868c6bcfc73497b51dadce4bf769b88153d751e129a82961d6350b",
@@ -2003,17 +1930,17 @@
               "simpleTags": [
                 "azurelinux-3.0-net10.0-fpm-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:8e2f126264c570ac539421d6c3af01aab5c80fa9a9428cb7eb22e26e329ac638",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:0493fcdc6b51cd049b6efa6e8b5f21403fcb2a9ff6155c1c37f3b5af573f5ab3",
               "baseImageDigest": "mcr.microsoft.com/azurelinux/base/core@sha256:3d80808f5246bec33b0ba1c13c11ae5639fb322520b4781a8ca8e061e3817cf9",
               "osType": "Linux",
               "osVersion": "azurelinux3.0",
               "architecture": "amd64",
-              "created": "2026-12-15T05:20:26.6736644Z",
+              "created": "2027-01-01T05:26:51.4686899Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/2eba9bb2156ba455b5664109640bb4114a09a135/src/azurelinux/3.0/net10.0/fpm/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:5c53ccbd64fecd66687d254424b922c5e6fc9e866cd669e75f553f69717eef9e",
-                  "size": 246930357
+                  "digest": "sha256:4f6e7a896f9a211872a7931fdac209d8fe5a60ddd70930def9941a6403d5f7f9",
+                  "size": 250008197
                 },
                 {
                   "digest": "sha256:ddaaa6ebbf86b351d505320720ecb1d611256daf0e2f10d82fce204fcfbd6dcd",
@@ -2030,21 +1957,21 @@
               "simpleTags": [
                 "azurelinux-3.0-net10.0-opt-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:99dd8ade3d9cb9622aa8f7d24ba12f11d5b2d01b5a5fe45a96c9d80e9fce9d19",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:5290728e9ec38792554a8e510dfcad07f3bb4ff523e8217605866cd197567543",
               "baseImageDigest": "mcr.microsoft.com/azurelinux/base/core@sha256:3d80808f5246bec33b0ba1c13c11ae5639fb322520b4781a8ca8e061e3817cf9",
               "osType": "Linux",
               "osVersion": "azurelinux3.0",
               "architecture": "amd64",
-              "created": "2026-12-15T05:51:39.7597762Z",
+              "created": "2027-01-01T05:46:51.6408496Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/2df8d7824c63e17d9b10195f690c530c82b6e26a/src/azurelinux/3.0/net10.0/opt/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:07079a1602d3f0a68836295e259450aea859609a07e197e39af87f862d1f3cf8",
-                  "size": 479126066
+                  "digest": "sha256:84e0fe618ebd7d92a983ed9004f1aee4626e2953baabf09c44f26c301fd0d8ce",
+                  "size": 479126741
                 },
                 {
-                  "digest": "sha256:1fbceed8bfff61025cf69bd60530c50976e8c9b0c30f0541b20f05f216d26d5a",
-                  "size": 247304075
+                  "digest": "sha256:278478de2344fee0fcac15356217d0ef8dd84b55be59483256d5e2cb896c7bac",
+                  "size": 264321775
                 },
                 {
                   "digest": "sha256:ddaaa6ebbf86b351d505320720ecb1d611256daf0e2f10d82fce204fcfbd6dcd",
@@ -2061,21 +1988,21 @@
               "simpleTags": [
                 "azurelinux-3.0-net10.0-opt-arm64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:7a2a95df5964cc593c080a72fb602014412bc6a9b46ac1b01ae71faad2d57c5b",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:81be342d532bf25e53dccb73d41cd45b54f4ef63b08d57255188323f38f9e2de",
               "baseImageDigest": "mcr.microsoft.com/azurelinux/base/core@sha256:3d80808f5246bec33b0ba1c13c11ae5639fb322520b4781a8ca8e061e3817cf9",
               "osType": "Linux",
               "osVersion": "azurelinux3.0",
               "architecture": "arm64",
-              "created": "2026-12-15T06:55:06.79673Z",
+              "created": "2027-01-01T06:51:38.4016752Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/2df8d7824c63e17d9b10195f690c530c82b6e26a/src/azurelinux/3.0/net10.0/opt/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:741ded7dda432f2d9d41ccc063af3d6238f3c774791d9181ea551423e9bf15e3",
-                  "size": 489680983
+                  "digest": "sha256:cb264d387d359860337dae431c79d31e4da76d686a37498d24bdb8c534b924ca",
+                  "size": 489681094
                 },
                 {
-                  "digest": "sha256:3ec490b9a5180c30b7cb59391f96b097b72a2b4c915f1aae87e918c414632355",
-                  "size": 275539211
+                  "digest": "sha256:5f888412e57bc5d150a18194a616a1101fb619fb4b17c11106a3379d028f8337",
+                  "size": 294501850
                 },
                 {
                   "digest": "sha256:dc0bea02b59541b94a963b014a14aab8ee9652a22b28b47c0287eae06290c9df",
@@ -2292,29 +2219,29 @@
               "simpleTags": [
                 "azurelinux-3.0-net11.0-build-aot-test-nginx-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:23d56bb1582a28ec6ae9bb7bceef0a065f445566da86c96b7625559bef1160d2",
-              "baseImageDigest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:c2baf7ee93dea4bd529991b1abf5abf709e68ef8582461c7a1558d6ad065c6bf",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:4ce1208e8243b12b8bb1d662bd948582888d3dfbd67c211b6c91c2a739c30f43",
+              "baseImageDigest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:8cc752fe2081ec2295b45d7acaf908d1f3b13bd83960e2588faa9bc5ca63efc5",
               "osType": "Linux",
               "osVersion": "azurelinux3.0",
               "architecture": "amd64",
-              "created": "2026-12-15T05:59:23.5075267Z",
+              "created": "2027-01-01T05:50:32.2947631Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/eeb2e0a60b7dce8aa24aee288f7acbfd54f22070/src/azurelinux/3.0/net11.0/build-aot-test-nginx/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:6992fb91806c45263e50d3e5cb2426c830bbe98078d460ceb29088f91ce42262",
+                  "digest": "sha256:a495e6edf15e587239e4d3ce275509a452078857044feab2a65f03a870012795",
                   "size": 181
                 },
                 {
-                  "digest": "sha256:72dc45121bb26ed56365974ef50f026146f1e6390cd7e2a49285b50d9eed56aa",
-                  "size": 239429339
+                  "digest": "sha256:8c7ea5da8b19da32daeb5c461f2410875b68af25050e1dbdf46b6571a9b8f257",
+                  "size": 239420036
                 },
                 {
-                  "digest": "sha256:7260cf67cbb34f28486397c6c7b922a3d40ba2b46843da0de1d7f80b30825f7d",
-                  "size": 240061218
+                  "digest": "sha256:67d38ae693ab14a2238e5a0d766ce4f9227a7e9c3748128d2c310c15aadd7b6c",
+                  "size": 240059194
                 },
                 {
-                  "digest": "sha256:5377062442edc603dea12858479741c3b210f22e7bb1fae038f16fccfebca5e4",
-                  "size": 302141881
+                  "digest": "sha256:5d7b78b16d1183f12661223315e84a1fc6da353a52a7c3f192ffe14d927e9e4d",
+                  "size": 318050567
                 },
                 {
                   "digest": "sha256:dcc84762afa42af3226c7eef540e1f012289169f20787baf88bbf58cc003e77e",
@@ -2339,21 +2266,21 @@
               "simpleTags": [
                 "azurelinux-3.0-net11.0-build-aot-test-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:c2baf7ee93dea4bd529991b1abf5abf709e68ef8582461c7a1558d6ad065c6bf",
-              "baseImageDigest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:7b0473962b4fbcaa0dd36160fba368f1cb0d7734d115de116ad4c98a80d83b1e",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:8cc752fe2081ec2295b45d7acaf908d1f3b13bd83960e2588faa9bc5ca63efc5",
+              "baseImageDigest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:b00a2baee9db3ca21e2ef80e635f3ee0fc8b395a05d7490e9325d6d3a2670d44",
               "osType": "Linux",
               "osVersion": "azurelinux3.0",
               "architecture": "amd64",
-              "created": "2026-12-15T05:58:09.1836845Z",
+              "created": "2027-01-01T05:49:12.154793Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/eeb2e0a60b7dce8aa24aee288f7acbfd54f22070/src/azurelinux/3.0/net11.0/build-aot-test/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:7260cf67cbb34f28486397c6c7b922a3d40ba2b46843da0de1d7f80b30825f7d",
-                  "size": 240061218
+                  "digest": "sha256:67d38ae693ab14a2238e5a0d766ce4f9227a7e9c3748128d2c310c15aadd7b6c",
+                  "size": 240059194
                 },
                 {
-                  "digest": "sha256:5377062442edc603dea12858479741c3b210f22e7bb1fae038f16fccfebca5e4",
-                  "size": 302141881
+                  "digest": "sha256:5d7b78b16d1183f12661223315e84a1fc6da353a52a7c3f192ffe14d927e9e4d",
+                  "size": 318050567
                 },
                 {
                   "digest": "sha256:dcc84762afa42af3226c7eef540e1f012289169f20787baf88bbf58cc003e77e",
@@ -2378,17 +2305,17 @@
               "simpleTags": [
                 "azurelinux-3.0-net11.0-build-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:7b0473962b4fbcaa0dd36160fba368f1cb0d7734d115de116ad4c98a80d83b1e",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:b00a2baee9db3ca21e2ef80e635f3ee0fc8b395a05d7490e9325d6d3a2670d44",
               "baseImageDigest": "mcr.microsoft.com/dotnet/runtime-deps@sha256:4555412fffcae4114686586d360a05403fe074a44d037c81dc986f6fbf92a1f1",
               "osType": "Linux",
               "osVersion": "azurelinux3.0",
               "architecture": "amd64",
-              "created": "2026-12-15T05:56:59.4635505Z",
+              "created": "2027-01-01T05:47:59.1490643Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/05d94985c1932077df4974501ae0a84a22926180/src/azurelinux/3.0/net11.0/build/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:5377062442edc603dea12858479741c3b210f22e7bb1fae038f16fccfebca5e4",
-                  "size": 302141881
+                  "digest": "sha256:5d7b78b16d1183f12661223315e84a1fc6da353a52a7c3f192ffe14d927e9e4d",
+                  "size": 318050567
                 },
                 {
                   "digest": "sha256:dcc84762afa42af3226c7eef540e1f012289169f20787baf88bbf58cc003e77e",
@@ -3216,17 +3143,17 @@
               "simpleTags": [
                 "azurelinux-3.0-net11.0-fpm-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:1e22c2d0679d1dd0d065cfd6fb35fb578b3fe798c87f9be248dc06d4b82343fa",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:7bf1bc09a93f1371c6b6a9a06216e39874e4e9ec582303a06f0fa2cb49297536",
               "baseImageDigest": "mcr.microsoft.com/azurelinux/base/core@sha256:3d80808f5246bec33b0ba1c13c11ae5639fb322520b4781a8ca8e061e3817cf9",
               "osType": "Linux",
               "osVersion": "azurelinux3.0",
               "architecture": "amd64",
-              "created": "2026-12-15T06:03:32.436167Z",
+              "created": "2027-01-01T06:00:04.0624119Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/2eba9bb2156ba455b5664109640bb4114a09a135/src/azurelinux/3.0/net11.0/fpm/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:abef85178bcfdb69e0da347d7a9d1d56b55bfc43fda49841a83de4d9783a75a7",
-                  "size": 246930456
+                  "digest": "sha256:e630ead263e761b6895a53f5b62e5bd6ca8beeefc56c68fe8a5665f33d1d1e8c",
+                  "size": 250008007
                 },
                 {
                   "digest": "sha256:ddaaa6ebbf86b351d505320720ecb1d611256daf0e2f10d82fce204fcfbd6dcd",
@@ -3243,21 +3170,21 @@
               "simpleTags": [
                 "azurelinux-3.0-net11.0-opt-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:ad2140bcfe82920256c9e67d0538a6bb2dbb56b635df5905416daf4c21fe1aa8",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:18202e84e75d14291c14509427ed73ef97adc6bd8a0e26bf2936e48f170da5ae",
               "baseImageDigest": "mcr.microsoft.com/azurelinux/base/core@sha256:3d80808f5246bec33b0ba1c13c11ae5639fb322520b4781a8ca8e061e3817cf9",
               "osType": "Linux",
               "osVersion": "azurelinux3.0",
               "architecture": "amd64",
-              "created": "2026-12-15T06:00:41.6171061Z",
+              "created": "2027-01-01T06:21:51.4473571Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/9947573b2c9eced182b64ad62d341a51aca18ced/src/azurelinux/3.0/net11.0/opt/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:dc245d397440b0efcce74203fc7e87746fd15bad6b374405c7e4c19b1797a880",
-                  "size": 526240715
+                  "digest": "sha256:eb4e68a7e5f030dd114fbc562c015da6f8e4a1ea5b9f750861e5ee7c1d720726",
+                  "size": 526240676
                 },
                 {
-                  "digest": "sha256:ee65825c36b58db19d6a6b92200f2f95b83920d5ebb2df52b541db89de19d6eb",
-                  "size": 247304089
+                  "digest": "sha256:a167b4320a8475812bbfb6a2e71003fb032400d036434ce29fe1b4b811b8aa15",
+                  "size": 264321337
                 },
                 {
                   "digest": "sha256:ddaaa6ebbf86b351d505320720ecb1d611256daf0e2f10d82fce204fcfbd6dcd",
@@ -3274,21 +3201,21 @@
               "simpleTags": [
                 "azurelinux-3.0-net11.0-opt-arm64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:5db5042996fd8aedacb8a407142af40e31451d9dafcd192523a5c3917ed2ef27",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:bb67ae5662189d905e3fe97461ad03e8f9513bd255e348340e1546673e08f04e",
               "baseImageDigest": "mcr.microsoft.com/azurelinux/base/core@sha256:3d80808f5246bec33b0ba1c13c11ae5639fb322520b4781a8ca8e061e3817cf9",
               "osType": "Linux",
               "osVersion": "azurelinux3.0",
               "architecture": "arm64",
-              "created": "2026-12-15T07:01:14.1253246Z",
+              "created": "2027-01-01T06:58:29.1947722Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/9947573b2c9eced182b64ad62d341a51aca18ced/src/azurelinux/3.0/net11.0/opt/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:f0d2a08d7e0664866e4e201591268930d564496a911724767d956bb5ba61763c",
-                  "size": 536848570
+                  "digest": "sha256:31a455b2e2edf3e2c11822b6ad4017d89d50bf9165dab6d323d71138d1a9a999",
+                  "size": 536848597
                 },
                 {
-                  "digest": "sha256:7f9f604a2f907db9780a598518b9e571cbdd82843a9466c60db2ff94b75a8aa2",
-                  "size": 275539089
+                  "digest": "sha256:1690fc95d67a16e78b51ca38ee4decb0e5f706ee3c538fc5170a27510cf216d3",
+                  "size": 294501995
                 },
                 {
                   "digest": "sha256:dc0bea02b59541b94a963b014a14aab8ee9652a22b28b47c0287eae06290c9df",
@@ -3450,17 +3377,17 @@
               "simpleTags": [
                 "azurelinux-3.0-net8.0-build-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:65b4e3e7cfd48753c6a50d9c6163612deff2deffd7d6b5a989420ab25b8d2224",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:64cf5b97765d05f8730065a0dc2cf9f7396cb6a49004bb465dd58deb6a6e6dfe",
               "baseImageDigest": "mcr.microsoft.com/dotnet/runtime-deps@sha256:f6d9f2f99c00cd9f8dbbe113b954cddd72851567368672dab0047d98ce0621cf",
               "osType": "Linux",
               "osVersion": "azurelinux3.0",
               "architecture": "amd64",
-              "created": "2026-12-15T06:11:59.6931692Z",
+              "created": "2027-01-01T06:31:54.6203655Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/2eba9bb2156ba455b5664109640bb4114a09a135/src/azurelinux/3.0/net8.0/build/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:861e691dfdc518d1861506791546f4b6e27b0782bc9db0a1e2e06dcae5644b67",
-                  "size": 285784783
+                  "digest": "sha256:7c32d2eb9eac0759f807b3561564f34b020f1db07ccbb3398a9ad1cfb9161a20",
+                  "size": 302882600
                 },
                 {
                   "digest": "sha256:2b248a5c923c6385a8692535b0344ab4bea72d6f87b71e70029460da6008f08a",
@@ -4055,17 +3982,17 @@
               "simpleTags": [
                 "azurelinux-3.0-net8.0-fpm-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:98a349014abc4db9aff8148ebead3316e6c7ec7252e08aefb2cfbf7556496ee8",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:3905ec1bb503c4e0551fe43d3d9dcfac51922c1e887b06e6abdf7aea7a363118",
               "baseImageDigest": "mcr.microsoft.com/azurelinux/base/core@sha256:3d80808f5246bec33b0ba1c13c11ae5639fb322520b4781a8ca8e061e3817cf9",
               "osType": "Linux",
               "osVersion": "azurelinux3.0",
               "architecture": "amd64",
-              "created": "2026-12-15T06:12:34.6420008Z",
+              "created": "2027-01-01T06:35:11.7002054Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/2eba9bb2156ba455b5664109640bb4114a09a135/src/azurelinux/3.0/net8.0/fpm/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:d4b66eec9b534d690ec0442d1a5d744c2019773bee509dcc09472b403164420c",
-                  "size": 426251126
+                  "digest": "sha256:013e48141155a7e3dc1c8288ba2210f9c4ab859dfd31101fef309e4289822661",
+                  "size": 429330645
                 },
                 {
                   "digest": "sha256:ddaaa6ebbf86b351d505320720ecb1d611256daf0e2f10d82fce204fcfbd6dcd",
@@ -4154,21 +4081,21 @@
                 "azurelinux-3.0-renovate-45-amd64",
                 "azurelinux-3.0-renovate-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:f6d0d0143d18c9d5551a4b157223c9e956e5b92322366453c1c9fcd0bcae284f",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:ee7d3049d1643f2c5e3b5d8477e59a6d0730338ff9b43cfd5dc614d476b205e2",
               "baseImageDigest": "mcr.microsoft.com/azurelinux/base/core@sha256:3d80808f5246bec33b0ba1c13c11ae5639fb322520b4781a8ca8e061e3817cf9",
               "osType": "Linux",
               "osVersion": "azurelinux3.0",
               "architecture": "amd64",
-              "created": "2026-12-15T06:27:55.4228131Z",
+              "created": "2027-01-01T06:44:41.6818592Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/af1edcef9beb39a82f1ac2dabb51ab1d3929b4ae/src/azurelinux/3.0/renovate/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:b5821e929a7b6e22c7a0529a73aec9294495dc1549695e76cc69290545da0669",
-                  "size": 134965455
+                  "digest": "sha256:7fac0a0c7291541225c1fa87e423cba3225b712bb68e992cfd6db222b843d866",
+                  "size": 133186192
                 },
                 {
-                  "digest": "sha256:cf52ee996ee1e1a6f6bac71c379925188657c930b587b3ca60c06b5866999d93",
-                  "size": 200858253
+                  "digest": "sha256:b6782d25fab80039177e3cc78ca4faf7fe13c4a8b1d0e27796d9e5a629bf358f",
+                  "size": 203968610
                 },
                 {
                   "digest": "sha256:ddaaa6ebbf86b351d505320720ecb1d611256daf0e2f10d82fce204fcfbd6dcd",
@@ -4263,41 +4190,41 @@
               "simpleTags": [
                 "azurelinux-4.0-net10.0-build-aot-test-chrome-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:dfcaa501c95fea596e7e29bbfc6fd6dff2ec26c8a32d50263adc2a29be040511",
-              "baseImageDigest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:b5a2be88455184313029ffe982e0f193750914f2015669709bf34b1fb9ad289b",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:af5cfd270e422819b455259ceb270f433652503a873ce61d929e03fa4b01f6fd",
+              "baseImageDigest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:11c30dd3b41bf77b6329ce1b3d869fcd647eb5ec5315103ea2ffa9b4fd787cc9",
               "osType": "Linux",
               "osVersion": "azurelinux4.0",
               "architecture": "amd64",
-              "created": "2026-12-15T06:50:00.638133Z",
+              "created": "2027-01-01T06:31:33.8570263Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/d5a45077989c28ebdaa565ef297824f55c4921ed/src/azurelinux/4.0/net10.0/build-aot-test-chrome/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:c152d849a1b38f8977d02503ff2e2646b3e6777227e73a16952b3b5be1777406",
-                  "size": 282438372
+                  "digest": "sha256:8b556c9aae7b8334d89208f00f2e6b4be7d8339443711d5ff9f5eda48ea28996",
+                  "size": 282450229
                 },
                 {
-                  "digest": "sha256:16bd277e89a713be7a356b8056e2fab3c3e0e9a7050c3cdea78caf9947348a4c",
-                  "size": 227986228
+                  "digest": "sha256:e6926dca816c436dd81d3210710294baf35b46d6a9efe923337454b5bc9e001a",
+                  "size": 227973739
                 },
                 {
-                  "digest": "sha256:691c77b4bc529e36b4f8686023c74db131031e4fca1c9b36bd83d33874a4d50b",
-                  "size": 118251
+                  "digest": "sha256:c6991c0728c46afa5ce159fb5ee07efe7d32a72836886b243b440739b512c7df",
+                  "size": 120290
                 },
                 {
-                  "digest": "sha256:d91d49daee94e4232ffc4652c57102ed8a5126f06ea765192f597225b3ecb392",
-                  "size": 190
+                  "digest": "sha256:72252008bb0d4d9713b3b174e688c0ec8570c5e02a143c9c630ccf128b2b68ee",
+                  "size": 188
                 },
                 {
-                  "digest": "sha256:d4e2c3872daec407d64160488b914aff96e0e4162eb9360e65731b9ecd60bf74",
-                  "size": 79174547
+                  "digest": "sha256:04184c410633d21097ccd2b42a87ec3ed88536575f3b0aefac8b491671ef7cef",
+                  "size": 79174546
                 },
                 {
-                  "digest": "sha256:35a020b4fc19952d550669aff511c6a29eb5730a86bc14b898fc500ee09c62df",
-                  "size": 264462789
+                  "digest": "sha256:01c663041d3e7379ddadf7504d0185c2c73b0a52be9f067e9b664e2134a5090f",
+                  "size": 261974453
                 },
                 {
-                  "digest": "sha256:079e61b19e65572d64115bea07cd7826cca05609367f7240a705969cdfc86f66",
-                  "size": 30581783
+                  "digest": "sha256:f1f0945cf7b4702a5a3daa421cfe4d857dfe8524d6c2e1f8a4d3f5ec5ed9f235",
+                  "size": 30588971
                 }
               ]
             }
@@ -4310,37 +4237,37 @@
               "simpleTags": [
                 "azurelinux-4.0-net10.0-build-aot-test-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:b5a2be88455184313029ffe982e0f193750914f2015669709bf34b1fb9ad289b",
-              "baseImageDigest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:c7475ff601e966a579f4629c2f925cca2ec40dc0f480bd41975e3b7584e97f68",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:11c30dd3b41bf77b6329ce1b3d869fcd647eb5ec5315103ea2ffa9b4fd787cc9",
+              "baseImageDigest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:ae270f84d4058139623d5124dad1d5e94067a53aa6d89b891c367b09e104600f",
               "osType": "Linux",
               "osVersion": "azurelinux4.0",
               "architecture": "amd64",
-              "created": "2026-12-15T06:49:39.3338694Z",
+              "created": "2027-01-01T06:31:12.5080038Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/d5a45077989c28ebdaa565ef297824f55c4921ed/src/azurelinux/4.0/net10.0/build-aot-test/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:16bd277e89a713be7a356b8056e2fab3c3e0e9a7050c3cdea78caf9947348a4c",
-                  "size": 227986228
+                  "digest": "sha256:e6926dca816c436dd81d3210710294baf35b46d6a9efe923337454b5bc9e001a",
+                  "size": 227973739
                 },
                 {
-                  "digest": "sha256:691c77b4bc529e36b4f8686023c74db131031e4fca1c9b36bd83d33874a4d50b",
-                  "size": 118251
+                  "digest": "sha256:c6991c0728c46afa5ce159fb5ee07efe7d32a72836886b243b440739b512c7df",
+                  "size": 120290
                 },
                 {
-                  "digest": "sha256:d91d49daee94e4232ffc4652c57102ed8a5126f06ea765192f597225b3ecb392",
-                  "size": 190
+                  "digest": "sha256:72252008bb0d4d9713b3b174e688c0ec8570c5e02a143c9c630ccf128b2b68ee",
+                  "size": 188
                 },
                 {
-                  "digest": "sha256:d4e2c3872daec407d64160488b914aff96e0e4162eb9360e65731b9ecd60bf74",
-                  "size": 79174547
+                  "digest": "sha256:04184c410633d21097ccd2b42a87ec3ed88536575f3b0aefac8b491671ef7cef",
+                  "size": 79174546
                 },
                 {
-                  "digest": "sha256:35a020b4fc19952d550669aff511c6a29eb5730a86bc14b898fc500ee09c62df",
-                  "size": 264462789
+                  "digest": "sha256:01c663041d3e7379ddadf7504d0185c2c73b0a52be9f067e9b664e2134a5090f",
+                  "size": 261974453
                 },
                 {
-                  "digest": "sha256:079e61b19e65572d64115bea07cd7826cca05609367f7240a705969cdfc86f66",
-                  "size": 30581783
+                  "digest": "sha256:f1f0945cf7b4702a5a3daa421cfe4d857dfe8524d6c2e1f8a4d3f5ec5ed9f235",
+                  "size": 30588971
                 }
               ]
             }
@@ -4353,33 +4280,33 @@
               "simpleTags": [
                 "azurelinux-4.0-net10.0-build-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:c7475ff601e966a579f4629c2f925cca2ec40dc0f480bd41975e3b7584e97f68",
-              "baseImageDigest": "mcr.microsoft.com/azurelinux/core@sha256:a240a9f782f535099cbf4d60d0e5876914c225d17d5953928cd0b32e826644d5",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:ae270f84d4058139623d5124dad1d5e94067a53aa6d89b891c367b09e104600f",
+              "baseImageDigest": "mcr.microsoft.com/azurelinux/core@sha256:a30efbbaea046b2b6a717c8dc7862ae09feed2149b2b58104a1de5287dab9749",
               "osType": "Linux",
               "osVersion": "azurelinux4.0",
               "architecture": "amd64",
-              "created": "2026-12-15T06:49:23.1182631Z",
+              "created": "2027-01-01T06:30:55.9000319Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/d5a45077989c28ebdaa565ef297824f55c4921ed/src/azurelinux/4.0/net10.0/build/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:691c77b4bc529e36b4f8686023c74db131031e4fca1c9b36bd83d33874a4d50b",
-                  "size": 118251
+                  "digest": "sha256:c6991c0728c46afa5ce159fb5ee07efe7d32a72836886b243b440739b512c7df",
+                  "size": 120290
                 },
                 {
-                  "digest": "sha256:d91d49daee94e4232ffc4652c57102ed8a5126f06ea765192f597225b3ecb392",
-                  "size": 190
+                  "digest": "sha256:72252008bb0d4d9713b3b174e688c0ec8570c5e02a143c9c630ccf128b2b68ee",
+                  "size": 188
                 },
                 {
-                  "digest": "sha256:d4e2c3872daec407d64160488b914aff96e0e4162eb9360e65731b9ecd60bf74",
-                  "size": 79174547
+                  "digest": "sha256:04184c410633d21097ccd2b42a87ec3ed88536575f3b0aefac8b491671ef7cef",
+                  "size": 79174546
                 },
                 {
-                  "digest": "sha256:35a020b4fc19952d550669aff511c6a29eb5730a86bc14b898fc500ee09c62df",
-                  "size": 264462789
+                  "digest": "sha256:01c663041d3e7379ddadf7504d0185c2c73b0a52be9f067e9b664e2134a5090f",
+                  "size": 261974453
                 },
                 {
-                  "digest": "sha256:079e61b19e65572d64115bea07cd7826cca05609367f7240a705969cdfc86f66",
-                  "size": 30581783
+                  "digest": "sha256:f1f0945cf7b4702a5a3daa421cfe4d857dfe8524d6c2e1f8a4d3f5ec5ed9f235",
+                  "size": 30588971
                 }
               ]
             }
@@ -4514,41 +4441,41 @@
               "simpleTags": [
                 "azurelinux-4.0-net11.0-build-aot-test-chrome-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:ae5330d4ef6dae84e1f5ff7cd650f5807b3dd5dcbd0092527803770ca04c29b8",
-              "baseImageDigest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:0bac640d77be2a034b214dd19694a4346a005216191648bc91295abcf4458dd5",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:177b1c1dfd24c5bf678d7a0160012f01084ceb307147585a15ffe6ef58855899",
+              "baseImageDigest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:a8eb6ded109b56533371da861d85cff98fb3c97020743287cb9f499d79e36203",
               "osType": "Linux",
               "osVersion": "azurelinux4.0",
               "architecture": "amd64",
-              "created": "2026-12-15T06:37:42.1822678Z",
+              "created": "2027-01-01T05:58:02.0267341Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/d5a45077989c28ebdaa565ef297824f55c4921ed/src/azurelinux/4.0/net11.0/build-aot-test-chrome/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:64fd98faff89bb2a3efa586230f3b8b36d4b6d6a023915b99659f05679ba2eef",
-                  "size": 282436423
+                  "digest": "sha256:0a40bea23e60e5348a1c9a6aa76bdae535af3429d8801953f72a28fcab993ac5",
+                  "size": 282449228
                 },
                 {
-                  "digest": "sha256:f1eee04b9819e1f37eef0a56bcb10d4a8b6196334f197d9d36421e9029002905",
-                  "size": 227987378
+                  "digest": "sha256:7e159881c243632746155bd80c2ed86dc04bf262bb47c6bef301aa4ef8375423",
+                  "size": 227973065
                 },
                 {
-                  "digest": "sha256:04de7de9d874a2eaeefc15cc33efe060ffeedb7591fc29fb849311eb44ef26ea",
-                  "size": 118193
+                  "digest": "sha256:04063a1e78d90e0936653ad7068def92bde5f78b9b250c1f7e52d77ee573cdb7",
+                  "size": 120274
                 },
                 {
-                  "digest": "sha256:bacd407daaf6b738a6b178500359de0f69f1f5710e6d325057a16110d05a94a6",
-                  "size": 187
+                  "digest": "sha256:f38f549c878682142f4eb77d82edd6c300aace8977ab3d916ed596e3816ff573",
+                  "size": 188
                 },
                 {
-                  "digest": "sha256:67125335fc098b161f6b48650f0038293c1f9bb655378cedf45cf310f4172629",
-                  "size": 79174537
+                  "digest": "sha256:6ae5434f12086e4882d92923aa1d81b2bc1063c23c6143f5cc94d37e086d3c60",
+                  "size": 79174546
                 },
                 {
-                  "digest": "sha256:50591b57840518ad7787eb8d2a6e8e769d512bd057d575096d5996b2382ad191",
-                  "size": 264463653
+                  "digest": "sha256:a344a8e84b74dcc91f0eefb035dfb446bb3c9dd7d6cedf7581af4fb8d9f7cc64",
+                  "size": 261979439
                 },
                 {
-                  "digest": "sha256:079e61b19e65572d64115bea07cd7826cca05609367f7240a705969cdfc86f66",
-                  "size": 30581783
+                  "digest": "sha256:f1f0945cf7b4702a5a3daa421cfe4d857dfe8524d6c2e1f8a4d3f5ec5ed9f235",
+                  "size": 30588971
                 }
               ]
             }
@@ -4561,37 +4488,37 @@
               "simpleTags": [
                 "azurelinux-4.0-net11.0-build-aot-test-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:0bac640d77be2a034b214dd19694a4346a005216191648bc91295abcf4458dd5",
-              "baseImageDigest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:e920def58bf69ba9bde9790fa57be4d784226af0a56625fe10f7b4bc7d3a6150",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:a8eb6ded109b56533371da861d85cff98fb3c97020743287cb9f499d79e36203",
+              "baseImageDigest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:094a9a3c9e54e2781c56980c344105328d301fc2d8cce971c1368679bcdf4a2e",
               "osType": "Linux",
               "osVersion": "azurelinux4.0",
               "architecture": "amd64",
-              "created": "2026-12-15T06:37:21.2969694Z",
+              "created": "2027-01-01T05:57:40.6408053Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/d5a45077989c28ebdaa565ef297824f55c4921ed/src/azurelinux/4.0/net11.0/build-aot-test/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:f1eee04b9819e1f37eef0a56bcb10d4a8b6196334f197d9d36421e9029002905",
-                  "size": 227987378
+                  "digest": "sha256:7e159881c243632746155bd80c2ed86dc04bf262bb47c6bef301aa4ef8375423",
+                  "size": 227973065
                 },
                 {
-                  "digest": "sha256:04de7de9d874a2eaeefc15cc33efe060ffeedb7591fc29fb849311eb44ef26ea",
-                  "size": 118193
+                  "digest": "sha256:04063a1e78d90e0936653ad7068def92bde5f78b9b250c1f7e52d77ee573cdb7",
+                  "size": 120274
                 },
                 {
-                  "digest": "sha256:bacd407daaf6b738a6b178500359de0f69f1f5710e6d325057a16110d05a94a6",
-                  "size": 187
+                  "digest": "sha256:f38f549c878682142f4eb77d82edd6c300aace8977ab3d916ed596e3816ff573",
+                  "size": 188
                 },
                 {
-                  "digest": "sha256:67125335fc098b161f6b48650f0038293c1f9bb655378cedf45cf310f4172629",
-                  "size": 79174537
+                  "digest": "sha256:6ae5434f12086e4882d92923aa1d81b2bc1063c23c6143f5cc94d37e086d3c60",
+                  "size": 79174546
                 },
                 {
-                  "digest": "sha256:50591b57840518ad7787eb8d2a6e8e769d512bd057d575096d5996b2382ad191",
-                  "size": 264463653
+                  "digest": "sha256:a344a8e84b74dcc91f0eefb035dfb446bb3c9dd7d6cedf7581af4fb8d9f7cc64",
+                  "size": 261979439
                 },
                 {
-                  "digest": "sha256:079e61b19e65572d64115bea07cd7826cca05609367f7240a705969cdfc86f66",
-                  "size": 30581783
+                  "digest": "sha256:f1f0945cf7b4702a5a3daa421cfe4d857dfe8524d6c2e1f8a4d3f5ec5ed9f235",
+                  "size": 30588971
                 }
               ]
             }
@@ -4604,33 +4531,33 @@
               "simpleTags": [
                 "azurelinux-4.0-net11.0-build-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:e920def58bf69ba9bde9790fa57be4d784226af0a56625fe10f7b4bc7d3a6150",
-              "baseImageDigest": "mcr.microsoft.com/azurelinux/core@sha256:a240a9f782f535099cbf4d60d0e5876914c225d17d5953928cd0b32e826644d5",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:094a9a3c9e54e2781c56980c344105328d301fc2d8cce971c1368679bcdf4a2e",
+              "baseImageDigest": "mcr.microsoft.com/azurelinux/core@sha256:a30efbbaea046b2b6a717c8dc7862ae09feed2149b2b58104a1de5287dab9749",
               "osType": "Linux",
               "osVersion": "azurelinux4.0",
               "architecture": "amd64",
-              "created": "2026-12-15T06:37:05.0229318Z",
+              "created": "2027-01-01T05:57:23.3634354Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/272da45f0f28d538ff45955c8e9afae8525e0d4a/src/azurelinux/4.0/net11.0/build/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:04de7de9d874a2eaeefc15cc33efe060ffeedb7591fc29fb849311eb44ef26ea",
-                  "size": 118193
+                  "digest": "sha256:04063a1e78d90e0936653ad7068def92bde5f78b9b250c1f7e52d77ee573cdb7",
+                  "size": 120274
                 },
                 {
-                  "digest": "sha256:bacd407daaf6b738a6b178500359de0f69f1f5710e6d325057a16110d05a94a6",
-                  "size": 187
+                  "digest": "sha256:f38f549c878682142f4eb77d82edd6c300aace8977ab3d916ed596e3816ff573",
+                  "size": 188
                 },
                 {
-                  "digest": "sha256:67125335fc098b161f6b48650f0038293c1f9bb655378cedf45cf310f4172629",
-                  "size": 79174537
+                  "digest": "sha256:6ae5434f12086e4882d92923aa1d81b2bc1063c23c6143f5cc94d37e086d3c60",
+                  "size": 79174546
                 },
                 {
-                  "digest": "sha256:50591b57840518ad7787eb8d2a6e8e769d512bd057d575096d5996b2382ad191",
-                  "size": 264463653
+                  "digest": "sha256:a344a8e84b74dcc91f0eefb035dfb446bb3c9dd7d6cedf7581af4fb8d9f7cc64",
+                  "size": 261979439
                 },
                 {
-                  "digest": "sha256:079e61b19e65572d64115bea07cd7826cca05609367f7240a705969cdfc86f66",
-                  "size": 30581783
+                  "digest": "sha256:f1f0945cf7b4702a5a3daa421cfe4d857dfe8524d6c2e1f8a4d3f5ec5ed9f235",
+                  "size": 30588971
                 }
               ]
             }
@@ -5766,21 +5693,21 @@
               "simpleTags": [
                 "azurelinux-4.0-net11.0-fpm-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:04031d2a1ad0e1227684a4202acdb05d3535939d4b5ac9f9a1344dc2450abeda",
-              "baseImageDigest": "mcr.microsoft.com/azurelinux/core@sha256:a240a9f782f535099cbf4d60d0e5876914c225d17d5953928cd0b32e826644d5",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:758e2bbfdf72a2b9a3aeb7833dad77b2881aaaa48f6b2104db6ee6ff322db776",
+              "baseImageDigest": "mcr.microsoft.com/azurelinux/core@sha256:a30efbbaea046b2b6a717c8dc7862ae09feed2149b2b58104a1de5287dab9749",
               "osType": "Linux",
               "osVersion": "azurelinux4.0",
               "architecture": "amd64",
-              "created": "2026-12-15T07:02:44.0583928Z",
+              "created": "2027-01-01T07:04:07.2825992Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/9164ce72ece18223c2b6b0ad475fd90d8f34fc1b/src/azurelinux/4.0/net11.0/fpm/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:146ce3ac67d64beeca2b50cba115a1cf19717272152c551145805adcd71c52da",
-                  "size": 250705053
+                  "digest": "sha256:3d8863217a9ac40c3baabd542ca24b600366038abd2f00fe59b0245312bbc5af",
+                  "size": 247902918
                 },
                 {
-                  "digest": "sha256:079e61b19e65572d64115bea07cd7826cca05609367f7240a705969cdfc86f66",
-                  "size": 30581783
+                  "digest": "sha256:f1f0945cf7b4702a5a3daa421cfe4d857dfe8524d6c2e1f8a4d3f5ec5ed9f235",
+                  "size": 30588971
                 }
               ]
             }
@@ -5793,25 +5720,25 @@
               "simpleTags": [
                 "azurelinux-4.0-net11.0-opt-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:fb81dff5a98b3918ccae5cc34bdafee9db9d09e8ebc7fae8ad23655405ca9886",
-              "baseImageDigest": "mcr.microsoft.com/azurelinux/core@sha256:a240a9f782f535099cbf4d60d0e5876914c225d17d5953928cd0b32e826644d5",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:42bfd08f3fba0d8f110706734f17ad21a67eacca30d2c2b1df0fde832b12e515",
+              "baseImageDigest": "mcr.microsoft.com/azurelinux/core@sha256:a30efbbaea046b2b6a717c8dc7862ae09feed2149b2b58104a1de5287dab9749",
               "osType": "Linux",
               "osVersion": "azurelinux4.0",
               "architecture": "amd64",
-              "created": "2026-12-15T07:26:29.9095475Z",
+              "created": "2027-01-01T07:20:07.4877969Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/9164ce72ece18223c2b6b0ad475fd90d8f34fc1b/src/azurelinux/4.0/net11.0/opt/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:1ab8721d8056796d8ea464d41677e863de62a8c6daa24ba19105cfd33cb96eaa",
-                  "size": 522592972
+                  "digest": "sha256:14f0e36511815ed827292338dec49195aeeb15f6165a8df8a83d5948b34ecca9",
+                  "size": 522597935
                 },
                 {
-                  "digest": "sha256:1022a6779d4aaf64a1da8e80545a5c63e3bbc07d4cd21ec2b05b1b816e4451f7",
-                  "size": 130310175
+                  "digest": "sha256:3d21dd1fdaaa726207526f225fb7e5d40607c1f9014325830d569c0548cee7b7",
+                  "size": 129610212
                 },
                 {
-                  "digest": "sha256:079e61b19e65572d64115bea07cd7826cca05609367f7240a705969cdfc86f66",
-                  "size": 30581783
+                  "digest": "sha256:f1f0945cf7b4702a5a3daa421cfe4d857dfe8524d6c2e1f8a4d3f5ec5ed9f235",
+                  "size": 30588971
                 }
               ]
             }
@@ -5824,25 +5751,25 @@
               "simpleTags": [
                 "azurelinux-4.0-net11.0-opt-arm64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:19c555cde4203ffe6c55b8fefa68a90d53fd8c33b8f854e14af9ca13561947e8",
-              "baseImageDigest": "mcr.microsoft.com/azurelinux/core@sha256:a240a9f782f535099cbf4d60d0e5876914c225d17d5953928cd0b32e826644d5",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:65c8be5d6d44ce8125ce7ab6bffde85e4d9cd7f72f7ef3e201d2116eab972512",
+              "baseImageDigest": "mcr.microsoft.com/azurelinux/core@sha256:a30efbbaea046b2b6a717c8dc7862ae09feed2149b2b58104a1de5287dab9749",
               "osType": "Linux",
               "osVersion": "azurelinux4.0",
               "architecture": "arm64",
-              "created": "2026-12-15T06:34:04.9530657Z",
+              "created": "2027-01-01T06:34:46.3146698Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/9164ce72ece18223c2b6b0ad475fd90d8f34fc1b/src/azurelinux/4.0/net11.0/opt/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:9da5b96b017fd6ddc2477112162cd2fa0c243854aa38f720067d2ff5c9717a30",
-                  "size": 528438189
+                  "digest": "sha256:c4a7be0f7dd895446d2e796502304d2828e61988ce753429a7abbac52f9a5138",
+                  "size": 528431378
                 },
                 {
-                  "digest": "sha256:6113b87b02d1a42a5420228e1a8f126ed18e33fa57ef042feadc61448588ca73",
-                  "size": 140064915
+                  "digest": "sha256:e2754f342c47cc172e319bc70bd6325558d25368c49ec43393fde59505eddde0",
+                  "size": 140054468
                 },
                 {
-                  "digest": "sha256:66c5cd3c3b4cea299c8035803efd26c48d1ae46f00188c1aa7f55091a945ddc5",
-                  "size": 29310025
+                  "digest": "sha256:9d9b8b23dc338515f7845cd203c501ea643f8a4dd2b267fa26e40b45415faf16",
+                  "size": 29297543
                 }
               ]
             }
@@ -6099,41 +6026,41 @@
               "simpleTags": [
                 "azurelinux-4.0-net12.0-build-aot-test-chrome-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:318007358e26830de4e71adc2c1300886053871af5562166eade5280032d24af",
-              "baseImageDigest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:ee088f85b74247390316475201d0cb35e4b288e06dae985e1609fa12fba974a4",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:b094daf49e071ede75b36a9e420ab06dbb4b09dca2ecf398888633b5b0782d6c",
+              "baseImageDigest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:229cbd3510fe8ff49ab55f4ec81cb6d6d2a4f1c435e4284a34e3b95f125e695e",
               "osType": "Linux",
               "osVersion": "azurelinux4.0",
               "architecture": "amd64",
-              "created": "2026-12-15T07:27:15.0376458Z",
+              "created": "2027-01-01T07:16:06.8864767Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/e481339e48a0e8dd5a94e25db14a1d6d01222e40/src/azurelinux/4.0/net12.0/build-aot-test-chrome/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:87920de86a46fd04c12683f65179d3ab43bf0e0c7fd156cf96f70cd05cb3e565",
-                  "size": 282437675
+                  "digest": "sha256:ab2866ac5c3bfddf26abee01202ebe7b26464c34b7a3901d0472bcc51b3ae1ab",
+                  "size": 282448962
                 },
                 {
-                  "digest": "sha256:38d3cf392e29bc33683f7ab4153da49e1fc6cea58a65c4ef44f044da49546f12",
-                  "size": 227987215
+                  "digest": "sha256:4aeb542f64b3fb470c6191b807d242e59db8dcb54eee2af7cc3e8610bd39fc68",
+                  "size": 227972887
                 },
                 {
-                  "digest": "sha256:8f125ea510cff9932181b279d436e66406c33bed76606623d0f9e5b1037a6e11",
-                  "size": 118237
+                  "digest": "sha256:a5f40573287820beac2d78ba3a5445eff95858154af7d3195af2fb7fbad95e22",
+                  "size": 120309
                 },
                 {
-                  "digest": "sha256:101676235dd7ddf22b2aee1e56cc319a76ce03aee8b08c8454bab9c2fc94acb9",
+                  "digest": "sha256:60f169aa6b24867b111ce9df08247c7c17d371ebb836ac9af8fd7c40599c53b2",
                   "size": 189
                 },
                 {
-                  "digest": "sha256:e63f5283ffe821bfdf4b5695685e3ba6083dd245f50b0d84d262adb84a13d5b2",
-                  "size": 79174545
+                  "digest": "sha256:18817e4382551876b98804c5c701eb5b8d884a6abf746b490e8b7309afb91e86",
+                  "size": 79174538
                 },
                 {
-                  "digest": "sha256:1a4e501fd5a40f5014c85a5b21ac0d036836162dac710c2e67ebdf44dcbb5886",
-                  "size": 264461857
+                  "digest": "sha256:2628f82517adffb4f718b5cefc655912c996ba8bd2560d2cd1b451567ddf7bec",
+                  "size": 261974259
                 },
                 {
-                  "digest": "sha256:079e61b19e65572d64115bea07cd7826cca05609367f7240a705969cdfc86f66",
-                  "size": 30581783
+                  "digest": "sha256:f1f0945cf7b4702a5a3daa421cfe4d857dfe8524d6c2e1f8a4d3f5ec5ed9f235",
+                  "size": 30588971
                 }
               ]
             }
@@ -6146,45 +6073,45 @@
               "simpleTags": [
                 "azurelinux-4.0-net12.0-build-aot-test-nginx-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:55f6be8229460b2ac953b44199863b7b85b695a0e24fe93acd2ee50b71713d68",
-              "baseImageDigest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:ee088f85b74247390316475201d0cb35e4b288e06dae985e1609fa12fba974a4",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:6c228d63501fb5896bffe4ee3dc8205b518f6c29ec166343ccf3a148e9fb6bdf",
+              "baseImageDigest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:229cbd3510fe8ff49ab55f4ec81cb6d6d2a4f1c435e4284a34e3b95f125e695e",
               "osType": "Linux",
               "osVersion": "azurelinux4.0",
               "architecture": "amd64",
-              "created": "2026-12-15T07:26:39.2700412Z",
+              "created": "2027-01-01T07:15:46.6528618Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/826b3b514188683a59e3cabeef72f9de702a7e53/src/azurelinux/4.0/net12.0/build-aot-test-nginx/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:a6c2d0e67c8bbeed7fd8b26d7b9e6d9f3b7a05a6e8e5676081d5d15f79e6dcb3",
+                  "digest": "sha256:a9f4c5e4d790936271af6787db5bd98e9771818f4989a823d384718ef414f7d7",
                   "size": 182
                 },
                 {
-                  "digest": "sha256:455413f4f8ed719522be6f3abfa5932aa44dcfce9fd30f36c9611bf2a04d414c",
-                  "size": 242357495
+                  "digest": "sha256:76bb2e041a7fc832ccfb179f4bb72abacb4c0e08a30c5f24f79e643dc5412af8",
+                  "size": 242367765
                 },
                 {
-                  "digest": "sha256:38d3cf392e29bc33683f7ab4153da49e1fc6cea58a65c4ef44f044da49546f12",
-                  "size": 227987215
+                  "digest": "sha256:4aeb542f64b3fb470c6191b807d242e59db8dcb54eee2af7cc3e8610bd39fc68",
+                  "size": 227972887
                 },
                 {
-                  "digest": "sha256:8f125ea510cff9932181b279d436e66406c33bed76606623d0f9e5b1037a6e11",
-                  "size": 118237
+                  "digest": "sha256:a5f40573287820beac2d78ba3a5445eff95858154af7d3195af2fb7fbad95e22",
+                  "size": 120309
                 },
                 {
-                  "digest": "sha256:101676235dd7ddf22b2aee1e56cc319a76ce03aee8b08c8454bab9c2fc94acb9",
+                  "digest": "sha256:60f169aa6b24867b111ce9df08247c7c17d371ebb836ac9af8fd7c40599c53b2",
                   "size": 189
                 },
                 {
-                  "digest": "sha256:e63f5283ffe821bfdf4b5695685e3ba6083dd245f50b0d84d262adb84a13d5b2",
-                  "size": 79174545
+                  "digest": "sha256:18817e4382551876b98804c5c701eb5b8d884a6abf746b490e8b7309afb91e86",
+                  "size": 79174538
                 },
                 {
-                  "digest": "sha256:1a4e501fd5a40f5014c85a5b21ac0d036836162dac710c2e67ebdf44dcbb5886",
-                  "size": 264461857
+                  "digest": "sha256:2628f82517adffb4f718b5cefc655912c996ba8bd2560d2cd1b451567ddf7bec",
+                  "size": 261974259
                 },
                 {
-                  "digest": "sha256:079e61b19e65572d64115bea07cd7826cca05609367f7240a705969cdfc86f66",
-                  "size": 30581783
+                  "digest": "sha256:f1f0945cf7b4702a5a3daa421cfe4d857dfe8524d6c2e1f8a4d3f5ec5ed9f235",
+                  "size": 30588971
                 }
               ]
             }
@@ -6197,37 +6124,37 @@
               "simpleTags": [
                 "azurelinux-4.0-net12.0-build-aot-test-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:ee088f85b74247390316475201d0cb35e4b288e06dae985e1609fa12fba974a4",
-              "baseImageDigest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:0316058ad07114d420b986e1839149ab40f48bcc6003de29483c0a647ff31157",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:229cbd3510fe8ff49ab55f4ec81cb6d6d2a4f1c435e4284a34e3b95f125e695e",
+              "baseImageDigest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:924e2c3830eee695cf842ad4db6604d8e09a53a6a0aa629f36999ffa19392438",
               "osType": "Linux",
               "osVersion": "azurelinux4.0",
               "architecture": "amd64",
-              "created": "2026-12-15T07:26:16.2901781Z",
+              "created": "2027-01-01T07:15:22.1996895Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/adbacca7de64fe1fccaf74b203b772cfa953cf2d/src/azurelinux/4.0/net12.0/build-aot-test/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:38d3cf392e29bc33683f7ab4153da49e1fc6cea58a65c4ef44f044da49546f12",
-                  "size": 227987215
+                  "digest": "sha256:4aeb542f64b3fb470c6191b807d242e59db8dcb54eee2af7cc3e8610bd39fc68",
+                  "size": 227972887
                 },
                 {
-                  "digest": "sha256:8f125ea510cff9932181b279d436e66406c33bed76606623d0f9e5b1037a6e11",
-                  "size": 118237
+                  "digest": "sha256:a5f40573287820beac2d78ba3a5445eff95858154af7d3195af2fb7fbad95e22",
+                  "size": 120309
                 },
                 {
-                  "digest": "sha256:101676235dd7ddf22b2aee1e56cc319a76ce03aee8b08c8454bab9c2fc94acb9",
+                  "digest": "sha256:60f169aa6b24867b111ce9df08247c7c17d371ebb836ac9af8fd7c40599c53b2",
                   "size": 189
                 },
                 {
-                  "digest": "sha256:e63f5283ffe821bfdf4b5695685e3ba6083dd245f50b0d84d262adb84a13d5b2",
-                  "size": 79174545
+                  "digest": "sha256:18817e4382551876b98804c5c701eb5b8d884a6abf746b490e8b7309afb91e86",
+                  "size": 79174538
                 },
                 {
-                  "digest": "sha256:1a4e501fd5a40f5014c85a5b21ac0d036836162dac710c2e67ebdf44dcbb5886",
-                  "size": 264461857
+                  "digest": "sha256:2628f82517adffb4f718b5cefc655912c996ba8bd2560d2cd1b451567ddf7bec",
+                  "size": 261974259
                 },
                 {
-                  "digest": "sha256:079e61b19e65572d64115bea07cd7826cca05609367f7240a705969cdfc86f66",
-                  "size": 30581783
+                  "digest": "sha256:f1f0945cf7b4702a5a3daa421cfe4d857dfe8524d6c2e1f8a4d3f5ec5ed9f235",
+                  "size": 30588971
                 }
               ]
             }
@@ -6240,33 +6167,33 @@
               "simpleTags": [
                 "azurelinux-4.0-net12.0-build-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:0316058ad07114d420b986e1839149ab40f48bcc6003de29483c0a647ff31157",
-              "baseImageDigest": "mcr.microsoft.com/azurelinux/core@sha256:a240a9f782f535099cbf4d60d0e5876914c225d17d5953928cd0b32e826644d5",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:924e2c3830eee695cf842ad4db6604d8e09a53a6a0aa629f36999ffa19392438",
+              "baseImageDigest": "mcr.microsoft.com/azurelinux/core@sha256:a30efbbaea046b2b6a717c8dc7862ae09feed2149b2b58104a1de5287dab9749",
               "osType": "Linux",
               "osVersion": "azurelinux4.0",
               "architecture": "amd64",
-              "created": "2026-12-15T07:26:00.0703921Z",
+              "created": "2027-01-01T07:15:05.4902949Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/272da45f0f28d538ff45955c8e9afae8525e0d4a/src/azurelinux/4.0/net12.0/build/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:8f125ea510cff9932181b279d436e66406c33bed76606623d0f9e5b1037a6e11",
-                  "size": 118237
+                  "digest": "sha256:a5f40573287820beac2d78ba3a5445eff95858154af7d3195af2fb7fbad95e22",
+                  "size": 120309
                 },
                 {
-                  "digest": "sha256:101676235dd7ddf22b2aee1e56cc319a76ce03aee8b08c8454bab9c2fc94acb9",
+                  "digest": "sha256:60f169aa6b24867b111ce9df08247c7c17d371ebb836ac9af8fd7c40599c53b2",
                   "size": 189
                 },
                 {
-                  "digest": "sha256:e63f5283ffe821bfdf4b5695685e3ba6083dd245f50b0d84d262adb84a13d5b2",
-                  "size": 79174545
+                  "digest": "sha256:18817e4382551876b98804c5c701eb5b8d884a6abf746b490e8b7309afb91e86",
+                  "size": 79174538
                 },
                 {
-                  "digest": "sha256:1a4e501fd5a40f5014c85a5b21ac0d036836162dac710c2e67ebdf44dcbb5886",
-                  "size": 264461857
+                  "digest": "sha256:2628f82517adffb4f718b5cefc655912c996ba8bd2560d2cd1b451567ddf7bec",
+                  "size": 261974259
                 },
                 {
-                  "digest": "sha256:079e61b19e65572d64115bea07cd7826cca05609367f7240a705969cdfc86f66",
-                  "size": 30581783
+                  "digest": "sha256:f1f0945cf7b4702a5a3daa421cfe4d857dfe8524d6c2e1f8a4d3f5ec5ed9f235",
+                  "size": 30588971
                 }
               ]
             }
@@ -7477,21 +7404,21 @@
               "simpleTags": [
                 "azurelinux-4.0-net12.0-fpm-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:41e904c4c767654a33dc425df5c96cb59083d11ceb6bddb0ec1a83ba02951248",
-              "baseImageDigest": "mcr.microsoft.com/azurelinux/core@sha256:a240a9f782f535099cbf4d60d0e5876914c225d17d5953928cd0b32e826644d5",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:828221e4140bec517b8b654480876edff966d6e784357b592e08649ea72cb7c4",
+              "baseImageDigest": "mcr.microsoft.com/azurelinux/core@sha256:a30efbbaea046b2b6a717c8dc7862ae09feed2149b2b58104a1de5287dab9749",
               "osType": "Linux",
               "osVersion": "azurelinux4.0",
               "architecture": "amd64",
-              "created": "2026-12-15T07:44:03.0864352Z",
+              "created": "2027-01-01T07:42:15.0650172Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/9164ce72ece18223c2b6b0ad475fd90d8f34fc1b/src/azurelinux/4.0/net12.0/fpm/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:4319523f3a39c27407ced345dda43e1cb2090624fd7994978faf5c3116e870f1",
-                  "size": 250705254
+                  "digest": "sha256:5ee47fa12eb76280b30a963742de84336c22f264fa80c8c0a20b0c448eb6129e",
+                  "size": 247902789
                 },
                 {
-                  "digest": "sha256:079e61b19e65572d64115bea07cd7826cca05609367f7240a705969cdfc86f66",
-                  "size": 30581783
+                  "digest": "sha256:f1f0945cf7b4702a5a3daa421cfe4d857dfe8524d6c2e1f8a4d3f5ec5ed9f235",
+                  "size": 30588971
                 }
               ]
             }
@@ -7504,25 +7431,25 @@
               "simpleTags": [
                 "azurelinux-4.0-net12.0-opt-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:3e1931e7b3b02a429640e1ffd4af0bda16822c1e1df879a7ab4c7800ff8db78e",
-              "baseImageDigest": "mcr.microsoft.com/azurelinux/core@sha256:a240a9f782f535099cbf4d60d0e5876914c225d17d5953928cd0b32e826644d5",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:1cc61fdd0ee82cf661f5573e12909ed756130ae91df4297cbd20e2f457230199",
+              "baseImageDigest": "mcr.microsoft.com/azurelinux/core@sha256:a30efbbaea046b2b6a717c8dc7862ae09feed2149b2b58104a1de5287dab9749",
               "osType": "Linux",
               "osVersion": "azurelinux4.0",
               "architecture": "amd64",
-              "created": "2026-12-15T07:47:42.2954397Z",
+              "created": "2027-01-01T08:01:12.1582879Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/daf4d2b883ec4a7fa0e30c25a4cdf8878550c0eb/src/azurelinux/4.0/net12.0/opt/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:d1c0d4f365442d28e1a78faa09dccd791b46a531efabcdd95264cffb6ad7eca8",
-                  "size": 496986211
+                  "digest": "sha256:b2ed8cd7d8ca3af922eb4357256a73109b2c53a29278da46a21daa24f54faf24",
+                  "size": 496985039
                 },
                 {
-                  "digest": "sha256:2051b2b0a03b7127ea74a2f504b76b8dc987f392b78b1367444ad318b412a694",
-                  "size": 130310068
+                  "digest": "sha256:fb4a1876c80578e14630951e1c52cfede6f5da18b6e9119a1af9ea84abfa7b08",
+                  "size": 129609975
                 },
                 {
-                  "digest": "sha256:079e61b19e65572d64115bea07cd7826cca05609367f7240a705969cdfc86f66",
-                  "size": 30581783
+                  "digest": "sha256:f1f0945cf7b4702a5a3daa421cfe4d857dfe8524d6c2e1f8a4d3f5ec5ed9f235",
+                  "size": 30588971
                 }
               ]
             }
@@ -7535,25 +7462,25 @@
               "simpleTags": [
                 "azurelinux-4.0-net12.0-opt-arm64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:3aa723aee293eced843a3e3bf4d093dfe738b26551081d6004138d88e3486b49",
-              "baseImageDigest": "mcr.microsoft.com/azurelinux/core@sha256:a240a9f782f535099cbf4d60d0e5876914c225d17d5953928cd0b32e826644d5",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:7d8031120430a372a9fdd966452be48d40bd70d70b66822d72f5c26d2b938aa4",
+              "baseImageDigest": "mcr.microsoft.com/azurelinux/core@sha256:a30efbbaea046b2b6a717c8dc7862ae09feed2149b2b58104a1de5287dab9749",
               "osType": "Linux",
               "osVersion": "azurelinux4.0",
               "architecture": "arm64",
-              "created": "2026-12-15T06:05:54.446674Z",
+              "created": "2027-01-01T06:05:04.6757884Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/daf4d2b883ec4a7fa0e30c25a4cdf8878550c0eb/src/azurelinux/4.0/net12.0/opt/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:4faa36ab4fcdb05773ddd7eefb6a6f2e23802773526582c9cf0dca66beb8745c",
-                  "size": 506250552
+                  "digest": "sha256:dbf9f097da49fca38629d2baaae41fe2194b269b50754ad696b00aa265086be3",
+                  "size": 506102010
                 },
                 {
-                  "digest": "sha256:6dd5e38b611dc22809cd401abaf78ac63b84a523cd8695320dc058a8e7f11b90",
-                  "size": 140064627
+                  "digest": "sha256:22a59ad5c9a6e9d959b3b83be0641f677034b1b8689fb360296ec23751451815",
+                  "size": 140054558
                 },
                 {
-                  "digest": "sha256:66c5cd3c3b4cea299c8035803efd26c48d1ae46f00188c1aa7f55091a945ddc5",
-                  "size": 29310025
+                  "digest": "sha256:9d9b8b23dc338515f7845cd203c501ea643f8a4dd2b267fa26e40b45415faf16",
+                  "size": 29297543
                 }
               ]
             }
@@ -7680,21 +7607,21 @@
               "simpleTags": [
                 "centos-stream-10-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:030f7c275558af7bad36978fcda18d39a5df939ce318716184ba0504ef5b125a",
-              "baseImageDigest": "quay.io/centos/centos@sha256:fa5985a9820c44fa81a329a8c0d5fbe2dcc38b82ae9baeb38e7eeaaee68b14fe",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:7d64fdda55aee872f4d428b49e63cad8685eb2b0901ca660c866d9baad72eca3",
+              "baseImageDigest": "quay.io/centos/centos@sha256:cd6f26541b81c79888f35ef10f0df31add383717774d84f3b73cec3d742f1a01",
               "osType": "Linux",
               "osVersion": "centos-stream10",
               "architecture": "amd64",
-              "created": "2026-12-15T06:51:15.0089703Z",
+              "created": "2027-01-01T09:21:08.1802563Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/cd5477b071518e27e5d8155f1ef606f341311484/src/centos-stream/10/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:787d32df2688e3eaf775959ef056c50e5e8e7d3b57cc8e4032a62f599bc33b24",
-                  "size": 736322877
+                  "digest": "sha256:f58fca332ed87bddaed78547f90c72971f8470f5ea20a39daed29f6df1364cde",
+                  "size": 741233519
                 },
                 {
-                  "digest": "sha256:529aa02f2663e4304cb4a4272f60c3db57fbfd5ddfe8e32cd9047bb2e19088c7",
-                  "size": 67219160
+                  "digest": "sha256:b0a24c7ca22d30b40ceaae493a6f684312c2ecfab5fee4130d90e4c6b3dcf7d6",
+                  "size": 67196786
                 }
               ]
             }
@@ -7707,33 +7634,33 @@
               "simpleTags": [
                 "centos-stream-10-helix-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:4a398f771959adb2665d85837816f8dd445dfa0b8fd4e8a4f03164b4f7ceff17",
-              "baseImageDigest": "quay.io/centos/centos@sha256:fa5985a9820c44fa81a329a8c0d5fbe2dcc38b82ae9baeb38e7eeaaee68b14fe",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:dacdf92ecd07b0461ba4303426b238001648ae825ae4508acec1e6035a5a4a16",
+              "baseImageDigest": "quay.io/centos/centos@sha256:cd6f26541b81c79888f35ef10f0df31add383717774d84f3b73cec3d742f1a01",
               "osType": "Linux",
               "osVersion": "centos-stream10",
               "architecture": "amd64",
-              "created": "2026-12-15T08:52:24.5671853Z",
+              "created": "2027-01-01T08:33:18.7001602Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/268fe29b6ed8e993e5a5154ea533bf8c70b1a924/src/centos-stream/10/helix/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:0cc0c4d197e08e712b75ff352aa40ef5842e8aacadcc0bbed4c17f50876f8ecd",
-                  "size": 22338156
+                  "digest": "sha256:887cff9bc6ccc794e4eab9c62d40bdd1a3da1d91a45eed9a8d324cb432d98a74",
+                  "size": 22338673
                 },
                 {
-                  "digest": "sha256:a7732b8920edfe4af12f8d76ef13acadcad00ee939a8de2aa1dba3e64bb3ef86",
-                  "size": 4013988
+                  "digest": "sha256:bc8849f0c7ae2ac66067546b9d894dd8a1e1d95987afed2c267b1816edd3f66a",
+                  "size": 4013960
                 },
                 {
-                  "digest": "sha256:334808ae8691abffc7747d59f8245a2bd5608c422f3da2651b3f7e70b53f9d50",
-                  "size": 1335
+                  "digest": "sha256:7024c149876cffb919551e340cdde30355674b459405f044cbb6fe8b31037cbe",
+                  "size": 1333
                 },
                 {
-                  "digest": "sha256:924dec7cc8bf3ee389846e15e937b3d193c4c8b1c1a8ccc331dfe45f699f077f",
-                  "size": 462856836
+                  "digest": "sha256:ed5bc330778d38f6748675f87da0806adfce5ccccbb8764f0256dd566fad3313",
+                  "size": 467786548
                 },
                 {
-                  "digest": "sha256:529aa02f2663e4304cb4a4272f60c3db57fbfd5ddfe8e32cd9047bb2e19088c7",
-                  "size": 67219160
+                  "digest": "sha256:b0a24c7ca22d30b40ceaae493a6f684312c2ecfab5fee4130d90e4c6b3dcf7d6",
+                  "size": 67196786
                 }
               ]
             }
@@ -7787,21 +7714,21 @@
                 "centos-stream-9-amd64",
                 "centos-stream9"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:346cdb8a9cc7c5409054bb840b6e1a69901fcabab79822fbe5506f0c5b5ed365",
-              "baseImageDigest": "quay.io/centos/centos@sha256:712c1f756bf584e0cdb32c8455040904dee860b4b06167aa6c8bebabd34a7b39",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:c8376c8504293a47375e7edb36c32d9b41929e0c9baa2a15744448d07b749f2b",
+              "baseImageDigest": "quay.io/centos/centos@sha256:b33c02027732769fe042ef2c4b9ae7ba3f60bd9c04cc4bc0bae4ab99b25c9da9",
               "osType": "Linux",
               "osVersion": "centos-stream9",
               "architecture": "amd64",
-              "created": "2026-12-15T08:55:30.0586167Z",
+              "created": "2027-01-01T09:25:39.8451428Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/c788df6b90eb6594bcecf4cbd620470043744006/src/centos-stream/9/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:76bce1740029cd2ecff1f287060fc6c5813d7094fd8d34bb16adfc1280ea6eb1",
-                  "size": 907537415
+                  "digest": "sha256:a260b12dcd5d9a1643166ebd58d284a2625de696c0385f5e6d660c19c6b94258",
+                  "size": 909920720
                 },
                 {
-                  "digest": "sha256:2300a2407e382bd0f2c8cb0ee4a9f1946133752c987f5fdea75f79389ea1f709",
-                  "size": 66573769
+                  "digest": "sha256:4856b5e7daa5e3a4ed23a9bac99b0f90f2c39b548cdc6991a855529807207d19",
+                  "size": 66583211
                 }
               ]
             }
@@ -7816,37 +7743,37 @@
                 "centos-stream-9-helix-amd64",
                 "centos-stream9-helix"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:dea613690438d17b8c0cc2d248c397c63906d57e3d46ce35697a44772e430790",
-              "baseImageDigest": "quay.io/centos/centos@sha256:712c1f756bf584e0cdb32c8455040904dee860b4b06167aa6c8bebabd34a7b39",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:1847018a83f959964315b6e109230cdca0f1e411d4ff9ee7c392e294a8438306",
+              "baseImageDigest": "quay.io/centos/centos@sha256:b33c02027732769fe042ef2c4b9ae7ba3f60bd9c04cc4bc0bae4ab99b25c9da9",
               "osType": "Linux",
               "osVersion": "centos-stream9",
               "architecture": "amd64",
-              "created": "2026-12-15T08:56:22.822302Z",
+              "created": "2027-01-01T08:58:58.9156126Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/268fe29b6ed8e993e5a5154ea533bf8c70b1a924/src/centos-stream/9/helix/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:f8c6689ae7bc277392ca49ea9f70e33861d1aa5a7dd54eda481244cb3660b769",
-                  "size": 34900886
+                  "digest": "sha256:df0dfa3d298e2e9a36f28ab8b46300c49ca7250d45c106535d95f9947d2bbe45",
+                  "size": 34912033
                 },
                 {
                   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
                   "size": 32
                 },
                 {
-                  "digest": "sha256:c89c75de0136400d573c921105937717afeaa6e28eb58eedd77bb10065182b88",
-                  "size": 1336
+                  "digest": "sha256:306942f96cd5e19d4f2486e5e2135dc3e400634058067e6f18552c6e3c114c7b",
+                  "size": 1330
                 },
                 {
-                  "digest": "sha256:f6ff4bf7fed5d9dd61b30a1af379bc450a0d0dc5b940ce300d5d0c9894ca6f90",
+                  "digest": "sha256:7d395bfadec22dcc2ee285114a961078c4287dae58fe1f3f66a21d762c5bf47e",
                   "size": 154
                 },
                 {
-                  "digest": "sha256:3bcc6b1d01313b3363e81d3db8d6a636cc465025f40d7bd60745fb89948e44aa",
-                  "size": 274781108
+                  "digest": "sha256:1e670ca0742af49c096875e8a4ac7942e84437754ef10f92985ef43b6571af89",
+                  "size": 274782624
                 },
                 {
-                  "digest": "sha256:2300a2407e382bd0f2c8cb0ee4a9f1946133752c987f5fdea75f79389ea1f709",
-                  "size": 66573769
+                  "digest": "sha256:4856b5e7daa5e3a4ed23a9bac99b0f90f2c39b548cdc6991a855529807207d19",
+                  "size": 66583211
                 }
               ]
             }
@@ -7861,41 +7788,41 @@
                 "centos-stream-9-mlnet-helix-amd64",
                 "centos-stream9-mlnet-helix"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:54ba06aea511ec4b7afff07c7cf8170dce1a120ad26bc12861d6e0d605589d94",
-              "baseImageDigest": "quay.io/centos/centos@sha256:712c1f756bf584e0cdb32c8455040904dee860b4b06167aa6c8bebabd34a7b39",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:99b2395126cd609c236326a195a95321419d1f6d78145233637a40b3ae936a73",
+              "baseImageDigest": "quay.io/centos/centos@sha256:b33c02027732769fe042ef2c4b9ae7ba3f60bd9c04cc4bc0bae4ab99b25c9da9",
               "osType": "Linux",
               "osVersion": "centos-stream9",
               "architecture": "amd64",
-              "created": "2026-12-15T06:25:37.0216919Z",
+              "created": "2027-01-01T07:30:48.9902251Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/268fe29b6ed8e993e5a5154ea533bf8c70b1a924/src/centos-stream/9/mlnet/helix/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:5905027b78512d647122a42a5058ff8fc32fe7c649206bd662a71deb919aae75",
-                  "size": 34908029
+                  "digest": "sha256:797e03288f06f540abacf6f7f8a7d7109a3d79832553fa3e12509987b2549eb5",
+                  "size": 34915286
                 },
                 {
                   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
                   "size": 32
                 },
                 {
-                  "digest": "sha256:1ab6a211c01a4a81ea060c97832f07f8891d8cf68d934300731f9c17353f251e",
-                  "size": 2013
+                  "digest": "sha256:371748221c3eb58be14bb9b33c6d2ab1e6714d1c05639d087f7cced228eb02b1",
+                  "size": 2008
                 },
                 {
-                  "digest": "sha256:096e19f0dd183feac3bfdf57437a9f51d12312e96cb9bc21c0a68dbb51167001",
-                  "size": 154
+                  "digest": "sha256:b929a6586ba978783b31f51a5fc8fabfef166345538572b95ee6b3cc7871c4be",
+                  "size": 153
                 },
                 {
-                  "digest": "sha256:0d96d16999d6b8d24e4639e621f7b4654f96cd9a1d01564cd93d95bcd1b14c65",
-                  "size": 290744
+                  "digest": "sha256:e24d86d6f1cb997df0147c9bc88e9c077d13c872d9445c24f3a89d3445c3f833",
+                  "size": 290729
                 },
                 {
-                  "digest": "sha256:f2f0e16c05fcb96ff48f9e8fefdeff893f52dd20685d030f2624372b23e75b38",
-                  "size": 709731172
+                  "digest": "sha256:b2305fa79d003721f1bf0b2cf7d36844466ba78fed7626d78c8cad7359c84856",
+                  "size": 712087602
                 },
                 {
-                  "digest": "sha256:2300a2407e382bd0f2c8cb0ee4a9f1946133752c987f5fdea75f79389ea1f709",
-                  "size": 66573769
+                  "digest": "sha256:4856b5e7daa5e3a4ed23a9bac99b0f90f2c39b548cdc6991a855529807207d19",
+                  "size": 66583211
                 }
               ]
             }
@@ -7908,57 +7835,57 @@
               "simpleTags": [
                 "debian-12-gcc13-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:8b3578584727fc80635203b74efe745b3f67f948b0692a3b17990c089213bba8",
-              "baseImageDigest": "library/gcc@sha256:923dc680fad02d5dd652b722bd0db26a616aa017d6674389bcaa6141c2e0e872",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:ce15ca4c1cc59a1ab3873a28476106450d162c65c107933302f91dd8bc643cbf",
+              "baseImageDigest": "library/gcc@sha256:8b415224ed9c921155ad877fe7439d5437c0679915e383cc25c7d3ccc7590866",
               "osType": "Linux",
               "osVersion": "bookworm",
               "architecture": "amd64",
-              "created": "2026-12-15T08:58:37.4255887Z",
+              "created": "2027-01-01T07:40:41.1258292Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/7a1ea1cf24565dd9592f11abca83f19badb06c36/src/debian/12/gcc13/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:d49f2c32f40a3c4d7151dfeedca11513cf9a34923bc4a472646e581a9a6faeb3",
-                  "size": 171
+                  "digest": "sha256:6ef67a0ee9d36c3b5ec61575832bc7cf33b2f30956827faab4b59fdce3c95707",
+                  "size": 173
                 },
                 {
-                  "digest": "sha256:b43abca967917be545af6a7fef5561074bf163e80713cd61616e6ef4539468df",
-                  "size": 550703166
+                  "digest": "sha256:1d3692a888142acd95f2f44677a51a6b40d7a372a9c4b8a413ad678f3e6bf375",
+                  "size": 543181152
                 },
                 {
-                  "digest": "sha256:6127d3c5c8710acce1c509ca4cedfc23fba30d76354c0c424679acb74097b309",
-                  "size": 353
+                  "digest": "sha256:04780b762de5057994aa6a94bdf80637ccb17d501c649945b038fcfe6fad2c01",
+                  "size": 356
                 },
                 {
-                  "digest": "sha256:9ba6fc1240ef6be0f2aaf451b57fc57d6dd7bc2c388550a7b495955612dbc7da",
-                  "size": 1799
+                  "digest": "sha256:c50ab32982ab7e95d80d0db93d21d5820f5a5e9c329127d482e3085eaf3467c4",
+                  "size": 1801
                 },
                 {
-                  "digest": "sha256:c2ae7b4f95c535f7cdf7d4f355b017cd04173221a6f589c90c4d4c8af164d1f6",
-                  "size": 9604
+                  "digest": "sha256:93ea30d0199e856340e2512cd4000fe308a1b65535bc4498ba36209c36b87dd8",
+                  "size": 9606
                 },
                 {
-                  "digest": "sha256:f6b253c823c1362d74d195ef6693a15a9f12f9b291136c4891bb075601d94386",
-                  "size": 145798493
+                  "digest": "sha256:ed7ca664d13b45af41a74eba24d19dc12c8d180f4026ecc36143f7f7beeed0e7",
+                  "size": 145799485
                 },
                 {
-                  "digest": "sha256:3fa194a04e57e1e06ec47768753c79f54249433b6c953035dabf277c3a856a4e",
-                  "size": 2814223
+                  "digest": "sha256:ad3ab9795fa530ef56a562ba4449dcf39757abf540d19f861ae323ab8cd6af87",
+                  "size": 2813972
                 },
                 {
-                  "digest": "sha256:61803e51d3791410bd61857ddb7d0bd21a7322b7b464814be2f2ed86f45f6a8b",
-                  "size": 212328702
+                  "digest": "sha256:d55abb2a91a4b88cbfd3695edc4d0eb74534aa13938e03eff8cc3386bbdeac96",
+                  "size": 212049202
                 },
                 {
-                  "digest": "sha256:db1d5603818e4025d8c8e4b5578914535e7e3466d860768e69f957f49fc5fac8",
-                  "size": 64432507
+                  "digest": "sha256:ed3691e25b330046d75e04544f29e59b59c6b0fd531b884644deae890d083a56",
+                  "size": 64432519
                 },
                 {
-                  "digest": "sha256:bdae095a5e1967682906bd4de72089b39695c9f840e0639c2cae2c959288ec67",
-                  "size": 23873253
+                  "digest": "sha256:947a1ddac05962828b377dd99187238e77dba9c240bdc36c788f0b9d61ad614d",
+                  "size": 23873314
                 },
                 {
-                  "digest": "sha256:1e6e7ca511b93bafc42241ad75a24d3a61d0ff7191dfcd2337b8c61b142d978b",
-                  "size": 48526379
+                  "digest": "sha256:7a0f09ed50fc45b7720dfd8e71b473402e44de0efabdc9f035e153a488a19033",
+                  "size": 48533776
                 }
               ]
             }
@@ -7971,25 +7898,25 @@
               "simpleTags": [
                 "debian-12-gcc15-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:bc28696e0b4cbcd9e7c559c9916b77329a465887c78b11e61fd170cfcc0dbe11",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:7d461b3c178994ee108fdc9dad3db4ffdf5c7e49a407d63bbed4bc7008590a3f",
               "baseImageDigest": "library/gcc@sha256:9ca91b05c7b07d2979f16413e8b2cd6ec8a7c80ffca4121ccab0aeba33f90460",
               "osType": "Linux",
               "osVersion": "bookworm",
               "architecture": "amd64",
-              "created": "2026-12-15T07:59:53.7361257Z",
+              "created": "2027-01-01T09:29:34.4944917Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/7a1ea1cf24565dd9592f11abca83f19badb06c36/src/debian/12/gcc15/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:dd77d046e15b8960ab42a9565014c2ae1c10ab5e5694bd9721a1a618a2a5b0b3",
+                  "digest": "sha256:4b46713f706d3fc7ee649a0696191dcaccdac662aed38cbdc5e9bc7aad793436",
                   "size": 172
                 },
                 {
-                  "digest": "sha256:6344c031e938811d21288cae170877da1684d92ae815d64a0f353555a05ae75d",
-                  "size": 760475607
+                  "digest": "sha256:a6e377e0bf96e27badf78959e7679b9155ca0c5bbe3fe2618ad65687885ae689",
+                  "size": 760850069
                 },
                 {
-                  "digest": "sha256:05a2db6953efa9192e7e7b223606e610ea370e5cd8b07468665e2fcfc5dfbb71",
-                  "size": 357
+                  "digest": "sha256:b9f487e1811663f743446bb23bb179fa2cb13a072bafb71d01ca5b0762515d22",
+                  "size": 356
                 },
                 {
                   "digest": "sha256:1215b3410efde90dd3d675deb5524f94fddf06cef3938d3dc9d6ca396e00cb75",
@@ -8163,53 +8090,53 @@
               "simpleTags": [
                 "debian-13-gcc14-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:1df4d35d7d89b24389a132ad55a0e71de57838508d0640d6120297895659877e",
-              "baseImageDigest": "library/gcc@sha256:ae5dd864170e7b0829922d8f25a9bf69443d304ef2b86aef6f86b858a4899779",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:a169fc3b7419144e8e60b9eb38ca6dcbc805e8a3416d4f34856e2a5ac1b9aa22",
+              "baseImageDigest": "library/gcc@sha256:5a07fd96b737548c7e4a006560bbec0b7b9ee49903d23b25d0241def7d372567",
               "osType": "Linux",
               "osVersion": "trixie",
               "architecture": "amd64",
-              "created": "2026-12-15T09:08:23.5083278Z",
+              "created": "2027-01-01T09:35:01.0635497Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/7a1ea1cf24565dd9592f11abca83f19badb06c36/src/debian/13/gcc14/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:37b77f3630a94e6c99ad0dece1768d23538987510c4d632c4441a38b8cb4d861",
-                  "size": 789161623
+                  "digest": "sha256:6a25d59235d35cd752833554f70490776a62c4409b3c8d0b983bbd6544bf2cf4",
+                  "size": 776151646
                 },
                 {
-                  "digest": "sha256:3448348dab94779b5968bc5b598775f46b79634dbe3724607751444ee48c60a0",
-                  "size": 352
+                  "digest": "sha256:d6190303c67ee188dd1f429be4e266c9345af26f5d711dfa723a89a6218cd7cd",
+                  "size": 351
                 },
                 {
-                  "digest": "sha256:08b640a0774f74149e3e4ac9820949f76cf6ed1722e4b574fbb3279acf413715",
-                  "size": 2012
+                  "digest": "sha256:65067349bdce952d162dfae7e0f39eaa05e1abcec18bd8bee949c5cfd6fe4af4",
+                  "size": 2000
                 },
                 {
-                  "digest": "sha256:be558a0ffe7873f15d10c8bacc8d9be923e2449f12275ef49ab2a56620e23c43",
-                  "size": 10668
+                  "digest": "sha256:042ca82cd75bc0071d5b7da800e9cc81cee653ee2bce88666818bfb34e4b5d01",
+                  "size": 10628
                 },
                 {
-                  "digest": "sha256:8e69770bb7e6ed72de767528327473d1913779e1d4d2bcf34aa832d28ff0e2bf",
-                  "size": 156761733
+                  "digest": "sha256:379120b08138eb31c9c41bd6cf869b1f663ec9cead8ec23d0bce20099986fe41",
+                  "size": 156763309
                 },
                 {
-                  "digest": "sha256:502d8b4795155a98fa712931b9f0bfa0ec3a9ef887d40979c95db0ec41fa1b44",
-                  "size": 4617580
+                  "digest": "sha256:b36c77b73b04aa5917cf913b23275b5f0bee2ade3700bc7943b79563f901346c",
+                  "size": 4618704
                 },
                 {
-                  "digest": "sha256:54a0408b6d3e86504c9cc8cccb51282fdd539a96dddcdd39b4f544e2033ceed1",
-                  "size": 242937372
+                  "digest": "sha256:b1f6b78086fc3a0080de98def43aec85e44468b25730b2fd3394925678353fec",
+                  "size": 237546633
                 },
                 {
-                  "digest": "sha256:c2acb1a7e2440113768de2c5a81ca8c6c89281a433d4e9f05eecc3082aac2c04",
-                  "size": 67818732
+                  "digest": "sha256:dd02494ead16a1ff24a4c73be11e5c9019b55a7e0ebf1eba25a4a363e9e48cc2",
+                  "size": 68012946
                 },
                 {
-                  "digest": "sha256:f0be6780dc18eb58a60fabb4c8bedb0c3ea852f4f3c7d199d0dd2ca073068d3c",
-                  "size": 25650878
+                  "digest": "sha256:698d49b613c78a19f8c2d838a0048c4fc6942f43eb91b6a85d83ed5b1696a360",
+                  "size": 25619242
                 },
                 {
-                  "digest": "sha256:133e21d3e00f3d2179ee10bc16a86f143abd8d09d42089b8b8542a3f01c80448",
-                  "size": 49409288
+                  "digest": "sha256:b0a8c25fcc4a1bd6fb20746ceefa341604da76e8a8044eb166aa1ed4933a72c4",
+                  "size": 49503992
                 }
               ]
             }
@@ -8222,61 +8149,61 @@
               "simpleTags": [
                 "debian-13-gcc16-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:02703a2fb3de1b834cd5bc660f53e9b3314ba2848db9501dfeffe6e2ab6e2375",
-              "baseImageDigest": "library/gcc@sha256:ddbf0b2335b96f448abc6cbeec972da9b02a6ea9015b81445596d86bde4dcea2",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:960c39a9b70e80e7f4cd555dc45b200535028ae52b06ceadeeadbb6da27856c7",
+              "baseImageDigest": "library/gcc@sha256:5738433af0b366a8cd0108c4e009c92c252d10c1123ac5383fd63133a670d1cf",
               "osType": "Linux",
               "osVersion": "trixie",
               "architecture": "amd64",
-              "created": "2026-12-15T09:09:56.7892313Z",
+              "created": "2027-01-01T09:39:59.9936102Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/272da45f0f28d538ff45955c8e9afae8525e0d4a/src/debian/13/gcc16/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:fc6edca51318a7472c72512c5bb36eff8d82cc11600ec4c9b6f52e8851f573e0",
+                  "digest": "sha256:091450e0d8067a8d37644b4a45fbbe817c21d19f568d6e475b1b703551486cb3",
                   "size": 172
                 },
                 {
-                  "digest": "sha256:8634f6f5c2caffd3a056706135b5a667adb4955ca2817689948ce2225a178342",
-                  "size": 79174543
+                  "digest": "sha256:a518ff244b7c972d4408435b9de4aa69696e380cc75f68eb1b30ca943abd26ba",
+                  "size": 79174542
                 },
                 {
-                  "digest": "sha256:40792cdd84909f113bf9912c698bb3879bbeb513f0a2a076fb07a604842a534a",
-                  "size": 789329364
+                  "digest": "sha256:67960298a0501f1af078388f5bae097ca58d927055b975a0a8b3eba6f7023344",
+                  "size": 776325357
                 },
                 {
-                  "digest": "sha256:ea7a2e00d391abaa180fda46036164534684f6024ebaea42783ce4cdb87109dc",
+                  "digest": "sha256:fb3ba94a22126c0ef7edfe860003e4976b138c6e4c5c8b5848b629fbab8f1d0e",
                   "size": 352
                 },
                 {
-                  "digest": "sha256:dfccf16e62492440cd934191b11f28532dab423235a99d5654ebfe71930cebf0",
-                  "size": 2012
+                  "digest": "sha256:674e4c1386d65979ab1b28a64051f3caf95d428cd6bf9b6a11cb21672b287eee",
+                  "size": 2000
                 },
                 {
-                  "digest": "sha256:f9754a63760ae47a08249821150429cdc482c36b94517734c846df3724fb7bc1",
-                  "size": 10626
+                  "digest": "sha256:133345e8a8b153f5f05e9dca85dd63d8cc319ecf1befb2f2714afe9cf8afb64e",
+                  "size": 10600
                 },
                 {
-                  "digest": "sha256:0fdc2e1edf7a430034650d0971dfeaab0635070bb562e8a6e336852b2b64c1de",
-                  "size": 177495557
+                  "digest": "sha256:7b7bef8c48829de2e902aeb11e54e053d6f48fc3cfd3b72e02741aa10426e14d",
+                  "size": 177496743
                 },
                 {
-                  "digest": "sha256:17acbdaace1a958fbd57190f0c1e084107bba87bbfc1ace2762f328eeb9ec33b",
-                  "size": 4617508
+                  "digest": "sha256:ba3ee982e2799f295912d415ee4c6e8b33e5506bdb1740537fab931e5922d615",
+                  "size": 4618725
                 },
                 {
-                  "digest": "sha256:54a0408b6d3e86504c9cc8cccb51282fdd539a96dddcdd39b4f544e2033ceed1",
-                  "size": 242937372
+                  "digest": "sha256:b1f6b78086fc3a0080de98def43aec85e44468b25730b2fd3394925678353fec",
+                  "size": 237546633
                 },
                 {
-                  "digest": "sha256:c2acb1a7e2440113768de2c5a81ca8c6c89281a433d4e9f05eecc3082aac2c04",
-                  "size": 67818732
+                  "digest": "sha256:dd02494ead16a1ff24a4c73be11e5c9019b55a7e0ebf1eba25a4a363e9e48cc2",
+                  "size": 68012946
                 },
                 {
-                  "digest": "sha256:f0be6780dc18eb58a60fabb4c8bedb0c3ea852f4f3c7d199d0dd2ca073068d3c",
-                  "size": 25650878
+                  "digest": "sha256:698d49b613c78a19f8c2d838a0048c4fc6942f43eb91b6a85d83ed5b1696a360",
+                  "size": 25619242
                 },
                 {
-                  "digest": "sha256:133e21d3e00f3d2179ee10bc16a86f143abd8d09d42089b8b8542a3f01c80448",
-                  "size": 49409288
+                  "digest": "sha256:b0a8c25fcc4a1bd6fb20746ceefa341604da76e8a8044eb166aa1ed4933a72c4",
+                  "size": 49503992
                 }
               ]
             }
@@ -8457,21 +8384,21 @@
               "simpleTags": [
                 "fedora-43-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:617dc5b1004659c1aaf8be15cb0465e81e39cef7db276c04bd98b54cb2095493",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:871915e620e2337fdc46538736c645865982b2b9cd85ce879ad0bb37c16fa296",
               "baseImageDigest": "library/fedora@sha256:f01112b9a1f1d0504ad962d9adfa401425033f8ab067e0a821904ebdde5b8ca5",
               "osType": "Linux",
               "osVersion": "fedora43",
               "architecture": "amd64",
-              "created": "2026-12-15T06:23:23.3484592Z",
+              "created": "2027-01-01T07:47:20.0742786Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/272da45f0f28d538ff45955c8e9afae8525e0d4a/src/fedora/43/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:d364026607f6568cb633a5b98ab876f70d10dbe674f2d52f1e8b55291c4cb80c",
-                  "size": 79174549
+                  "digest": "sha256:f293446d7e9f32232b10e568d69a0d60405fac97f256bd24246937ac416b7b68",
+                  "size": 79174548
                 },
                 {
-                  "digest": "sha256:7fb862f256136f8067651267a6a98b5695dfc0f7edf5f20af2944cd545d59092",
-                  "size": 586454671
+                  "digest": "sha256:5088c9ace7b49c4fbe840c78d12755e1921e214c49f96c97aea380fa55d1937b",
+                  "size": 586462449
                 },
                 {
                   "digest": "sha256:0b29077730bf5134be742300ba4bda52ae71f657ecbb4ee5674800f82e22ae1a",
@@ -8531,21 +8458,21 @@
               "simpleTags": [
                 "fedora-44-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:b93a314705ae256f694ad946c0344d57cf02db0910bbdc1961c113e5555ffc99",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:496a5b6be5abe23308bb8753015f0640cd0c4ea3822789c0dd2dd0fcbdb26ae9",
               "baseImageDigest": "library/fedora@sha256:15da97ed9aa94dd3d92c3925eb89520f6c80e07ea7ee24cba848d1f8b6912b3e",
               "osType": "Linux",
               "osVersion": "fedora44",
               "architecture": "amd64",
-              "created": "2026-12-15T09:10:32.9073347Z",
+              "created": "2027-01-01T06:57:04.0931503Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/272da45f0f28d538ff45955c8e9afae8525e0d4a/src/fedora/44/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:220584c137cfccdaa0314f44395d480990cb1ef8df43f6b7b8a605e95f47c832",
-                  "size": 79174566
+                  "digest": "sha256:9f78d26e4d8af298f4c40cd36def7cea51b77347d4296dc296ac80201e519738",
+                  "size": 79174514
                 },
                 {
-                  "digest": "sha256:0fd4746bfd93207fc67aff9788738a4a8dabc7deb7133184a4e57ac33a0e5612",
-                  "size": 594977438
+                  "digest": "sha256:48c9306d95d76a76a2b10058927302cb4689f68bc7d3c6b387189ee7f9c34a13",
+                  "size": 602740707
                 },
                 {
                   "digest": "sha256:74c6c6c294999ef10ccd272b958edb972595de549c40034b37a79e9a83ccae8c",
@@ -8876,17 +8803,17 @@
                 "ubuntu-18.04-net10.0-abi-test-amd64",
                 "ubuntu-18.04-net11.0-abi-test-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:b3d87a3e08990de5a68d1c34cc1a25570aaa4ef03b7c7f0bbcc6e1a506b08168",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:301460868c2eb530aca59010f3c0445443cafc4d6978df42a312052f7626f044",
               "baseImageDigest": "ubuntu.azurecr.io/ubuntu@sha256:975b418c2c6c72bdfb978ac631c3fae2f42b752f5ab29dec706a01f3f6acc14b",
               "osType": "Linux",
               "osVersion": "bionic",
               "architecture": "amd64",
-              "created": "2026-12-15T05:52:31.4900437Z",
+              "created": "2027-01-01T08:10:32.8167388Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/0e11917cd6aa789bf86a2efa65f9e43f001be2ce/src/ubuntu/18.04/net10.0/abi-test/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:ac15d58c085a098c5beff0e4bfbb974df815adc953378e2e78d3cbd009994421",
-                  "size": 16425736
+                  "digest": "sha256:180bf7d03f4011b1987b05068a7399da1393ea4270deec02ce77298edbe21760",
+                  "size": 16425809
                 },
                 {
                   "digest": "sha256:7c457f213c7634afb95a0fb2410a74b7b5bc0ba527033362c240c7a11bef4331",
@@ -8904,17 +8831,17 @@
                 "ubuntu-18.04-net10.0-abi-test-arm64v8",
                 "ubuntu-18.04-net11.0-abi-test-arm64v8"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:b56768a10857e585e05f25ef587fa03c5e51e6cb9f4f2446597138e200a215b0",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:29775ff10bb9e83868325699bca8a79dc1a03f525d090dfaf581f4bf98ceb132",
               "baseImageDigest": "ubuntu.azurecr.io/ubuntu@sha256:975b418c2c6c72bdfb978ac631c3fae2f42b752f5ab29dec706a01f3f6acc14b",
               "osType": "Linux",
               "osVersion": "bionic",
               "architecture": "arm64",
-              "created": "2026-12-15T05:16:21.7993027Z",
+              "created": "2027-01-01T05:17:03.6962673Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/0e11917cd6aa789bf86a2efa65f9e43f001be2ce/src/ubuntu/18.04/net10.0/abi-test/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:b6f45f1774be00474b4b2574fdea909849adf185fd8e2e92da6d49421104e5b4",
-                  "size": 16545598
+                  "digest": "sha256:3375c4e33d846a0440b8e160fffa3f52ddaa61ef450f2c0d5c6869e32d801ff9",
+                  "size": 16545649
                 },
                 {
                   "digest": "sha256:064a9bb4736de1b2446f528e4eb37335378392cf9b95043d3e9970e253861702",
@@ -8996,28 +8923,28 @@
                 "ubuntu-22.04-coredeps",
                 "ubuntu-22.04-coredeps-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:fb9e17560fae54418e51ae24119743b20aa82b0351e6ce725bebdc141263d690",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:bbcac5d644b6400e577339768290716fb5e5f55c708f954140995e6c84cf3369",
               "baseImageDigest": "mcr.microsoft.com/powershell@sha256:a3affe99603400235501b8da8be5f9e40152d4db6557f698a91da0280f9e1469",
               "osType": "Linux",
               "osVersion": "jammy",
               "architecture": "amd64",
-              "created": "2026-12-15T08:09:17.9923675Z",
+              "created": "2027-01-01T07:30:41.7355549Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/af1edcef9beb39a82f1ac2dabb51ab1d3929b4ae/src/ubuntu/22.04/coredeps/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:c324800465a3ba50ab11cdc1d0f0158fdeab0754ae1286ff2979297914d0c5b9",
-                  "size": 48550011
+                  "digest": "sha256:b405f9004108826d611509b5d0bdc8a4a40bbf316e1e644112c60da54d52810d",
+                  "size": 48550603
                 },
                 {
-                  "digest": "sha256:54689b1097381db121c847820b3d71d8d80cb0892b8b2a94c66ebd194b767f5f",
-                  "size": 142329589
+                  "digest": "sha256:50c57b509f670abd3eb0444128e6d1b67367e881d04d6f4eb74682df75c96315",
+                  "size": 142338456
                 },
                 {
-                  "digest": "sha256:8677aced1148bd912deb2d289d6aa773ddf07ca250e0afe6ea442c0d7b61d714",
-                  "size": 67937032
+                  "digest": "sha256:eb0d64417d0a6399a496fbf3f12b024e08e73ea8ba56e593b3e5d4f34b30995c",
+                  "size": 68085045
                 },
                 {
-                  "digest": "sha256:235ee2ef75ea403a24041c99d5c4fedf68c9e03f70b996c9b209f6e93ffda498",
+                  "digest": "sha256:55607307ba9d86582c69b76a1f1fa5a84493fe72388782cdc9aae256e5916dc6",
                   "size": 736
                 },
                 {
@@ -9039,44 +8966,44 @@
               "simpleTags": [
                 "ubuntu-22.04-cross-armel-tizen"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:bd759f652c1aaefea27dde87091ed9a7be1b7ff23921949529538c53a36de8d1",
-              "baseImageDigest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:ab6b0be53378538cf34a2a6f627661f4f0a7187fb9cbf10808cd1a01cb972f3b",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:cae127e5ab0dc51a97c3d3c78f0a69b01fa349c639cf4855617776c82207b451",
+              "baseImageDigest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:bf50811f16d78ecbd1867e519014abe7b19737d4204151aea11ee5560b268a6f",
               "osType": "Linux",
               "osVersion": "bionic",
               "architecture": "amd64",
-              "created": "2026-12-15T08:10:55.0969273Z",
+              "created": "2027-01-01T07:32:11.9040548Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/8df58ee82c145bef308f793f7df8be3a9a5306c3/src/ubuntu/22.04/cross/armel-tizen/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:aa3e38d4cc2156be473c50e30d1523deb44ea871f881861a476a75a12864e83e",
-                  "size": 120615653
+                  "digest": "sha256:899f8a0919f604f4f0e65734916d1cab0f0e4d7ee17bea80e9aeba40a5e65956",
+                  "size": 120615329
                 },
                 {
-                  "digest": "sha256:4a9322713e73e59ea47cc98e77f13ec3810cbeac248deb126b05f82e8600c377",
-                  "size": 5948555
+                  "digest": "sha256:0c956610526336cfe6b00059c528c078068e1986fe9c466a8dd248a58d6671b4",
+                  "size": 5948849
                 },
                 {
-                  "digest": "sha256:4e056c8491414c3ffa127983b987b7b0c95d1a9deedad23eca749412831a0380",
-                  "size": 255103432
+                  "digest": "sha256:4aa49eb8ddccfb7037e59cc932c075fc7c3aa94f507dd6baa756692de59cf31e",
+                  "size": 255104019
                 },
                 {
-                  "digest": "sha256:7f6a54e3f3a09d1de21f358b76ced84dfc0a7a9f073c87a804fc852a28c03f03",
-                  "size": 70434272
+                  "digest": "sha256:5cb9c217e6bd15e3754fe1ebfc51d6ce63678b966632b47dcd625bfdf0d05467",
+                  "size": 70452546
                 },
                 {
-                  "digest": "sha256:c324800465a3ba50ab11cdc1d0f0158fdeab0754ae1286ff2979297914d0c5b9",
-                  "size": 48550011
+                  "digest": "sha256:b405f9004108826d611509b5d0bdc8a4a40bbf316e1e644112c60da54d52810d",
+                  "size": 48550603
                 },
                 {
-                  "digest": "sha256:54689b1097381db121c847820b3d71d8d80cb0892b8b2a94c66ebd194b767f5f",
-                  "size": 142329589
+                  "digest": "sha256:50c57b509f670abd3eb0444128e6d1b67367e881d04d6f4eb74682df75c96315",
+                  "size": 142338456
                 },
                 {
-                  "digest": "sha256:8677aced1148bd912deb2d289d6aa773ddf07ca250e0afe6ea442c0d7b61d714",
-                  "size": 67937032
+                  "digest": "sha256:eb0d64417d0a6399a496fbf3f12b024e08e73ea8ba56e593b3e5d4f34b30995c",
+                  "size": 68085045
                 },
                 {
-                  "digest": "sha256:235ee2ef75ea403a24041c99d5c4fedf68c9e03f70b996c9b209f6e93ffda498",
+                  "digest": "sha256:55607307ba9d86582c69b76a1f1fa5a84493fe72388782cdc9aae256e5916dc6",
                   "size": 736
                 },
                 {
@@ -9099,36 +9026,36 @@
                 "ubuntu-22.04-crossdeps",
                 "ubuntu-22.04-crossdeps-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:ab6b0be53378538cf34a2a6f627661f4f0a7187fb9cbf10808cd1a01cb972f3b",
-              "baseImageDigest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:fb9e17560fae54418e51ae24119743b20aa82b0351e6ce725bebdc141263d690",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:bf50811f16d78ecbd1867e519014abe7b19737d4204151aea11ee5560b268a6f",
+              "baseImageDigest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:bbcac5d644b6400e577339768290716fb5e5f55c708f954140995e6c84cf3369",
               "osType": "Linux",
               "osVersion": "jammy",
               "architecture": "amd64",
-              "created": "2026-12-15T08:10:10.1348221Z",
+              "created": "2027-01-01T07:31:30.1359185Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/0ea54ae790bf002b51381096fbbb429090f9ce26/src/ubuntu/22.04/crossdeps/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:4e056c8491414c3ffa127983b987b7b0c95d1a9deedad23eca749412831a0380",
-                  "size": 255103432
+                  "digest": "sha256:4aa49eb8ddccfb7037e59cc932c075fc7c3aa94f507dd6baa756692de59cf31e",
+                  "size": 255104019
                 },
                 {
-                  "digest": "sha256:7f6a54e3f3a09d1de21f358b76ced84dfc0a7a9f073c87a804fc852a28c03f03",
-                  "size": 70434272
+                  "digest": "sha256:5cb9c217e6bd15e3754fe1ebfc51d6ce63678b966632b47dcd625bfdf0d05467",
+                  "size": 70452546
                 },
                 {
-                  "digest": "sha256:c324800465a3ba50ab11cdc1d0f0158fdeab0754ae1286ff2979297914d0c5b9",
-                  "size": 48550011
+                  "digest": "sha256:b405f9004108826d611509b5d0bdc8a4a40bbf316e1e644112c60da54d52810d",
+                  "size": 48550603
                 },
                 {
-                  "digest": "sha256:54689b1097381db121c847820b3d71d8d80cb0892b8b2a94c66ebd194b767f5f",
-                  "size": 142329589
+                  "digest": "sha256:50c57b509f670abd3eb0444128e6d1b67367e881d04d6f4eb74682df75c96315",
+                  "size": 142338456
                 },
                 {
-                  "digest": "sha256:8677aced1148bd912deb2d289d6aa773ddf07ca250e0afe6ea442c0d7b61d714",
-                  "size": 67937032
+                  "digest": "sha256:eb0d64417d0a6399a496fbf3f12b024e08e73ea8ba56e593b3e5d4f34b30995c",
+                  "size": 68085045
                 },
                 {
-                  "digest": "sha256:235ee2ef75ea403a24041c99d5c4fedf68c9e03f70b996c9b209f6e93ffda498",
+                  "digest": "sha256:55607307ba9d86582c69b76a1f1fa5a84493fe72388782cdc9aae256e5916dc6",
                   "size": 736
                 },
                 {
@@ -9672,53 +9599,53 @@
                 "ubuntu-24.04",
                 "ubuntu-24.04-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:f1125859cd6ca8d3780214fb340f0d90e732efb5f1108bee8bf736ff4e5df311",
-              "baseImageDigest": "ubuntu.azurecr.io/ubuntu@sha256:b95915f6d5c4980d07be5ed2f7daf886a6b4888096d408e5bd50b098f4038e60",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:68c3c723333470db08dc972f903e353ff3c7cd8ef9c2f87684981b80d7ef3090",
+              "baseImageDigest": "ubuntu.azurecr.io/ubuntu@sha256:86e3eba23a12ea0a8ca5bb5bd5031eee819f29989902554c324cfc57bf2b3f5c",
               "osType": "Linux",
               "osVersion": "noble",
               "architecture": "amd64",
-              "created": "2026-12-15T07:37:47.850664Z",
+              "created": "2027-01-01T08:20:53.907498Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/272da45f0f28d538ff45955c8e9afae8525e0d4a/src/ubuntu/24.04/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:8c056b65ec53fb3633eed52ee5a22b49b59d095d7366d48af3c530466d91d480",
-                  "size": 48435382
+                  "digest": "sha256:d9f1c8fe155224db2a7dd322e5b34a93d47db7011fc531f3ae7f12fea19b14e9",
+                  "size": 48435392
                 },
                 {
-                  "digest": "sha256:ef1f5eb24a2a81dd1443ea3eae70a69089b74a31f80f0e64a3d670224094b1f7",
-                  "size": 79174516
+                  "digest": "sha256:7348e3a35df7b6705b66e319529b464755ebefbc397130871aef0c9851d91832",
+                  "size": 79174539
                 },
                 {
-                  "digest": "sha256:9574b11d452063091925c7d0578a809a3e14aa7234fed132653c6ab0a293b70b",
-                  "size": 1248408
+                  "digest": "sha256:3e80476d10b95400d5cdfce2f4ddf644f289f725710ada899cde3c26b645dbab",
+                  "size": 1248361
                 },
                 {
-                  "digest": "sha256:2a397091d71a8394a78c60750c645f869d7f9f97003e7b313e32eb749fc330c3",
-                  "size": 27249425
+                  "digest": "sha256:41fd153c976c65998796d1e18c3bd051b2226cf9e2dfdd987f9c30ee15a80349",
+                  "size": 27253314
                 },
                 {
-                  "digest": "sha256:70eb6bae427a9987afa4e6759086349d066c5d628e8e07d164444abe264a4320",
-                  "size": 131783607
+                  "digest": "sha256:059487921862c75bf3c99b6b5133c1accffda1782b73f1ef7187559a2478e855",
+                  "size": 131783405
                 },
                 {
-                  "digest": "sha256:27464acb353a43933795422e47cc151f0c49e0c9ae952a997dd71e7554a3fb2d",
-                  "size": 866594
+                  "digest": "sha256:1b9b93ac2029f310442fbfffa7b18d42a2cf7f35c456f1e86ced5fade97d4d83",
+                  "size": 866591
                 },
                 {
-                  "digest": "sha256:2fc40553dadfb2c7dc0af4bc597828822da6afbbb45a2c5e6daadb0a683ccf7d",
-                  "size": 24827061
+                  "digest": "sha256:4e665eb6e7a5e0b03b186608ea415c17409ba42c8d75747e2306311d229ef961",
+                  "size": 24827653
                 },
                 {
-                  "digest": "sha256:140b4eca5cf5ab2bca249466534313c7cc7e509590118fc6dbc8d6ad04973b39",
-                  "size": 404193117
+                  "digest": "sha256:a08da0f940c579161513e21501e2661afb2fbe69bde395cb07113a572c156f94",
+                  "size": 404333848
                 },
                 {
-                  "digest": "sha256:3d1ec93dd11f8ff6ebafb4538b536f1e80c8bcded5b84d9995b7e2227f2fea0a",
-                  "size": 1288
+                  "digest": "sha256:5ce1d472fd2a276c4239eb3401d748add45f6d71bc5601cbe40eb593c87abbbb",
+                  "size": 1289
                 },
                 {
-                  "digest": "sha256:973cd1c1109b3f09e66de7df94ff94586a69c1363c6fa3ceee2dc99f975cdd55",
-                  "size": 29795825
+                  "digest": "sha256:39c268a277d6dc79a3b843477e30545c6b47025b1810c1eb1e5041fd040a4c1b",
+                  "size": 29797721
                 }
               ]
             }
@@ -9732,53 +9659,53 @@
                 "ubuntu-24.04-arm64",
                 "ubuntu-24.04-arm64v8"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:71293e00259b1095a246589eecf55a6252bc67ee41aecba2fb206dcafbfe37f9",
-              "baseImageDigest": "ubuntu.azurecr.io/ubuntu@sha256:b95915f6d5c4980d07be5ed2f7daf886a6b4888096d408e5bd50b098f4038e60",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:2c9a6975bcee6352af8d278a202904a8f6e5dcaaa0f54482c356855cad421a55",
+              "baseImageDigest": "ubuntu.azurecr.io/ubuntu@sha256:86e3eba23a12ea0a8ca5bb5bd5031eee819f29989902554c324cfc57bf2b3f5c",
               "osType": "Linux",
               "osVersion": "noble",
               "architecture": "arm64",
-              "created": "2026-12-15T05:20:09.8157133Z",
+              "created": "2027-01-01T05:20:16.8274027Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/272da45f0f28d538ff45955c8e9afae8525e0d4a/src/ubuntu/24.04/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:4650d99ab0d7bffab172c67be8f07467cd3ea059ba807ad76a4bf95ce11127c3",
-                  "size": 49595729
+                  "digest": "sha256:8137ecb560fd44a3a6fd7a7952a43dda4ac865993bdfd6cbb343ed8ed275ead2",
+                  "size": 49595812
                 },
                 {
-                  "digest": "sha256:7e0dc6d5907e645427874b45b12db1074cca57ff0ab0bd252a9314c17bfbeac2",
-                  "size": 76625492
+                  "digest": "sha256:9f961246597b9743742cdecf7c91608bd4b7d53310bfacba203a3de52f9b462e",
+                  "size": 76625494
                 },
                 {
-                  "digest": "sha256:5fcec3a3c135af460264e404b60144e305a4cf6dd5b3a90b12d3c9b72bda4cb1",
-                  "size": 1505599
+                  "digest": "sha256:6dc31029fac75f0157bd642de89053175696b6179d9341a8999b94385ecc3730",
+                  "size": 1505811
                 },
                 {
-                  "digest": "sha256:fc5b0bca8c368a6825e1786d026a1276f77db5a219b36f061a8c96f9408bdf11",
-                  "size": 26593140
+                  "digest": "sha256:f8aba33b17bd654fa517f1ac6e9379552c007365f498304073c091a711476fbd",
+                  "size": 26576389
                 },
                 {
-                  "digest": "sha256:de6207f196b31cb6a456741bb4cb46e8eee7a0877df9f92d280fa1284482d013",
-                  "size": 135796746
+                  "digest": "sha256:4b452409f7f507cc508e60fc3c8b85cfefb1f508ae2bb6ca7360dddbfe668741",
+                  "size": 135796422
                 },
                 {
-                  "digest": "sha256:470c5fc6556c1e16b38ef3b5090f567a3dc7be0985e5ccc4fd1d7057195f7b5f",
+                  "digest": "sha256:1d7cd7ec8f80dd76b0aa06c57471c70d2c8d7a46a710728ad2a28cd4fa16eb6a",
                   "size": 936558
                 },
                 {
-                  "digest": "sha256:6e0351ffa5c745eff00658eb3f434004c18ad578439b25dba92993787ffa07cf",
-                  "size": 25392879
+                  "digest": "sha256:9b44db7ad1809d6bf3e81f8de1d35b97f85f024cd4b1297930698adb39618bb1",
+                  "size": 25413490
                 },
                 {
-                  "digest": "sha256:f87801df53bbe29635752cc37c10447160b54819613cab7110e4e6ee4164ce18",
-                  "size": 389023184
+                  "digest": "sha256:53e90bb3a54edc7e51ed41530178dc5a068be1c4b1c4d3b51a38709da5512b74",
+                  "size": 389161780
                 },
                 {
-                  "digest": "sha256:27bfc7a15db0f2d00a8e9fa313948566ba83c9cf1c50f31aa284499ececfa74e",
-                  "size": 1291
+                  "digest": "sha256:e177d0f409ba4cb16bb1854395757b07709b04385019709d2e714ca670cebc9d",
+                  "size": 1289
                 },
                 {
-                  "digest": "sha256:db78941d81a270f80f15ffc644e865daabc6aad876ce406accb07346f1eebd5d",
-                  "size": 28967716
+                  "digest": "sha256:3c0d6dc69913e8ddb8e682bf73c23cee0590d771ba46d3adb67077b91c6493cd",
+                  "size": 28971286
                 }
               ]
             }
@@ -9791,45 +9718,45 @@
               "simpleTags": [
                 "ubuntu-24.04-helix-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:bc29bcc1d1cca65b1fa8bab5214ed8111a465bbf007dc5f07dbc36d51f40751c",
-              "baseImageDigest": "ubuntu.azurecr.io/ubuntu@sha256:b95915f6d5c4980d07be5ed2f7daf886a6b4888096d408e5bd50b098f4038e60",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:e6a7ab53f0c5ec7bdb70994b724ad8ec2702c56a1472c72577266a56d51d1477",
+              "baseImageDigest": "ubuntu.azurecr.io/ubuntu@sha256:86e3eba23a12ea0a8ca5bb5bd5031eee819f29989902554c324cfc57bf2b3f5c",
               "osType": "Linux",
               "osVersion": "noble",
               "architecture": "amd64",
-              "created": "2026-12-15T08:22:49.7005636Z",
+              "created": "2027-01-01T08:38:53.294701Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/89eba749b40377de87104857747d1407db0de365/src/ubuntu/24.04/helix/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:8f61f13a019a4e850eb06fcdf5755767aa12e6d79f05fae4a7b4f44a58e9a484",
-                  "size": 22530388
+                  "digest": "sha256:a93c1cab9edf2b602882c53fd6659b62b8cb16454bcd1197ed9d0a1b169a6885",
+                  "size": 22529863
                 },
                 {
-                  "digest": "sha256:4fb79cb370f4585717177e2dff21d1102172a81d8ed73f4aa70c3899fcf9568f",
-                  "size": 4198023
+                  "digest": "sha256:cf3ab90d327142ecd704a4c82c563c5df29860877ae31921d864dc210c14b372",
+                  "size": 4197958
                 },
                 {
-                  "digest": "sha256:28e5c192f35e31dd072180dc75257096554327ff284e94638873e9393565314b",
-                  "size": 3762
+                  "digest": "sha256:03ee1a2af20288d31307d95c9c8077a324bb4f0814906299f5bfc176146ffddb",
+                  "size": 3761
                 },
                 {
-                  "digest": "sha256:c908694a28171161c57985687c6bc125c7124ad3699c22eae815a95415f7e6fe",
-                  "size": 1534
+                  "digest": "sha256:f2f8c0317a8c341186bb85f4a19f6fd652fd660f36137887e61640c15236bc1c",
+                  "size": 1536
                 },
                 {
-                  "digest": "sha256:f2e140d4ad15225c4d38d36566acaf8cb805f07612ffa15092469ddc9b47f853",
-                  "size": 7295739
+                  "digest": "sha256:c80d038d47c48771db6ebe39e2b76860b181a6fd512e167fb2082ecb51a9dd0b",
+                  "size": 7295198
                 },
                 {
-                  "digest": "sha256:31351e6fe3dfb399522d0150cb91e2c1daae059786355abdd58a71b3d7ae9d0f",
-                  "size": 553724592
+                  "digest": "sha256:087f8594d872a0546e28565752764694c4341e08d38d79ac00154aef9f7b9b32",
+                  "size": 553843619
                 },
                 {
-                  "digest": "sha256:346aeccb3cf408c7cc0e39e2908a79ee0d843085d2afc757e131ac36625fffe0",
-                  "size": 1288
+                  "digest": "sha256:409b58e53b796d8f7cb564b6a7b612e7578cbe31aba92221b473668f706201fc",
+                  "size": 1290
                 },
                 {
-                  "digest": "sha256:973cd1c1109b3f09e66de7df94ff94586a69c1363c6fa3ceee2dc99f975cdd55",
-                  "size": 29795825
+                  "digest": "sha256:39c268a277d6dc79a3b843477e30545c6b47025b1810c1eb1e5041fd040a4c1b",
+                  "size": 29797721
                 }
               ]
             }
@@ -9945,53 +9872,53 @@
                 "ubuntu-24.04-helix-android-29-amd64",
                 "ubuntu-24.04-helix-android-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:94369220c2719158260ea426e532bef4f06571ee5456988c2453c4424f55bb34",
-              "baseImageDigest": "ubuntu.azurecr.io/ubuntu@sha256:b95915f6d5c4980d07be5ed2f7daf886a6b4888096d408e5bd50b098f4038e60",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:e61414b7a35d8203414088aa9eabc53a7132bb40d7a55d6da8f3941e265ad5f9",
+              "baseImageDigest": "ubuntu.azurecr.io/ubuntu@sha256:86e3eba23a12ea0a8ca5bb5bd5031eee819f29989902554c324cfc57bf2b3f5c",
               "osType": "Linux",
               "osVersion": "noble",
               "architecture": "amd64",
-              "created": "2026-12-15T08:18:39.8333694Z",
+              "created": "2027-01-01T05:34:26.9110165Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/4a8f015c57aa12c3a404f1291f12c30a4f618fd9/src/ubuntu/24.04/helix/android/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:88e54b1ad11da3349d30b25c5292db3ea809fe5a5d54afa8a1d2d33cb5d04dd1",
-                  "size": 22529653
+                  "digest": "sha256:9e3ffaabd2e647014bc7afbb022e7980b43f538c110c8a55482ddb11662a454f",
+                  "size": 22529805
                 },
                 {
-                  "digest": "sha256:fe5256a55a0966e5d26b851bfb1d529cbdd972b4531a4b2b049ee3a7c3d60079",
-                  "size": 4198001
+                  "digest": "sha256:e6d3f5bdd8437ba592ba6aa90e6388673fb494aa373ce3f397efe09de5de73d7",
+                  "size": 4197886
                 },
                 {
-                  "digest": "sha256:9604751427836c80eea8087c91f76aa990f430064721678fc0b2f70a4dee34de",
-                  "size": 3133884
+                  "digest": "sha256:3510cd7451590d9259207f66a2e097dbb1f00e0f566c3428ae9d780d32d62f66",
+                  "size": 3133893
                 },
                 {
-                  "digest": "sha256:03f80b730f96723c0b752febc11907b3ad671bd1a293dc8948acfdaa63686c98",
+                  "digest": "sha256:e808780824e495fc0a4b6420ff80444ef94a6e372065685ecff4f18e7204f019",
                   "size": 171
                 },
                 {
-                  "digest": "sha256:9a06b2bae5da573eab031d61c30fa0adae7f233f16d94142b9cba9bcad82faaf",
-                  "size": 1296323680
+                  "digest": "sha256:e7607604b2ab15e24abb78f6474bd1f3de200fdc09e8907ddb6af36923370cd6",
+                  "size": 1296305141
                 },
                 {
-                  "digest": "sha256:0000304dc1d095828e7d2477c7756abe35e37ad5992e85a6dcd1f8efc1afebd2",
-                  "size": 3762
+                  "digest": "sha256:60fcebd16a4b1ae1efc4e17a0b6911b1334d9770523ce7ae1cd548be3a22c3f6",
+                  "size": 3761
                 },
                 {
-                  "digest": "sha256:764760e9cd7474260cb26dc1d8e928e7c627295d660d1b543d127137b0eb572c",
+                  "digest": "sha256:a542cf10957f29679c0bd2a900e6801de88b62db5db6b17f32b42ac29aa004e1",
                   "size": 1536
                 },
                 {
-                  "digest": "sha256:810e016350d8d20443df351a946819b033ffef5cff86d9a74a53313b44fd3392",
-                  "size": 719736560
+                  "digest": "sha256:8f938a2810dcda75ff8d29f17d502adfd35a998595168003b90d8ea40aab7db5",
+                  "size": 719882746
                 },
                 {
-                  "digest": "sha256:8f02b21ffd027f0c1cb83259f32df91c3f8efe658709d703153555000cde6ad5",
-                  "size": 1287
+                  "digest": "sha256:0c3c12bcb7249b285d0f9536041c81a4d4527f1f53422fce596b6a48a8a90cdc",
+                  "size": 1289
                 },
                 {
-                  "digest": "sha256:973cd1c1109b3f09e66de7df94ff94586a69c1363c6fa3ceee2dc99f975cdd55",
-                  "size": 29795825
+                  "digest": "sha256:39c268a277d6dc79a3b843477e30545c6b47025b1810c1eb1e5041fd040a4c1b",
+                  "size": 29797721
                 }
               ]
             }
@@ -10005,73 +9932,73 @@
                 "ubuntu-24.04-helix-webassembly",
                 "ubuntu-24.04-helix-webassembly-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:a3c2e2ad0b1e2acfc8aa2a96da75328315c8a88eb96cee1b442b6be641a3bb5c",
-              "baseImageDigest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:bc29bcc1d1cca65b1fa8bab5214ed8111a465bbf007dc5f07dbc36d51f40751c",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:12c4ee4e6f1443d71259e7aec9292a5618f69684def1f8e4ca2f46aced806d94",
+              "baseImageDigest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:e6a7ab53f0c5ec7bdb70994b724ad8ec2702c56a1472c72577266a56d51d1477",
               "osType": "Linux",
               "osVersion": "noble",
               "architecture": "amd64",
-              "created": "2026-12-15T08:24:32.4833169Z",
+              "created": "2027-01-01T08:39:53.68464Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/c64ae03b1ee4582d7f051cc970d46bda2baf39fa/src/ubuntu/24.04/helix/webassembly/amd64/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:270fd74f862edb557bc63b0ce0db8afd96e40138d1fa286833a350868e224d76",
-                  "size": 43477274
+                  "digest": "sha256:e428480c96acba4b1dbc44ad89e45571584c3fecbe03c8f0921e5dee1d18ba28",
+                  "size": 45048369
                 },
                 {
-                  "digest": "sha256:1bda06397f6aa7f34b681e9383929109fefbfaccd7792bef91bd34ab6800ce7c",
-                  "size": 12977937
+                  "digest": "sha256:505271e894336b9cc7cec5c025c7c26e9802c72543e929a6207b72ea7ec1f088",
+                  "size": 12959909
                 },
                 {
-                  "digest": "sha256:a70a826478b98a46f2294ce42b6adf7e6c0f94aa16c06d77568dfa8df54c8499",
-                  "size": 62451628
+                  "digest": "sha256:4d35e88436daeb65d9a22dc66b2a207f15daf14a223a1851505be929ed893a44",
+                  "size": 62451818
                 },
                 {
-                  "digest": "sha256:e3d5cd8b391fe4d534ce43bff700f320f4f02dee9059b9b5e95e5cbe45600099",
-                  "size": 1464
+                  "digest": "sha256:97776a8fc746341050d9cf3d404f15490f2fd7ffdc5ce6f5e703008bd010b946",
+                  "size": 1465
                 },
                 {
-                  "digest": "sha256:3a61a38e8a2bdd3dd4d683b731a8057b8c293a7ce06cf1cad2ce8ea25446efe6",
-                  "size": 866601
+                  "digest": "sha256:5c2de58561d31d6592795a7f56836dec5313e03f124e06df8e3c05f9135f7a1c",
+                  "size": 866603
                 },
                 {
-                  "digest": "sha256:68ddad773e573f14aae8d63e01d92740b807ca2261fc1eb7f1af5da218addc71",
-                  "size": 56011715
+                  "digest": "sha256:4c72de0f5bea91d6e219a1528cd8703261dc34dd22f30e54deccab8c18ffe4b9",
+                  "size": 56011731
                 },
                 {
-                  "digest": "sha256:844b66fe37ab39a8e4144a7aa353f60f09eeb99e6219164a0207cec70a201179",
-                  "size": 82791613
+                  "digest": "sha256:20897ed38a79b121009bec75173dc6324fddb9dcc1b3748fb590cd2b95d48c26",
+                  "size": 82791735
                 },
                 {
-                  "digest": "sha256:8f61f13a019a4e850eb06fcdf5755767aa12e6d79f05fae4a7b4f44a58e9a484",
-                  "size": 22530388
+                  "digest": "sha256:a93c1cab9edf2b602882c53fd6659b62b8cb16454bcd1197ed9d0a1b169a6885",
+                  "size": 22529863
                 },
                 {
-                  "digest": "sha256:4fb79cb370f4585717177e2dff21d1102172a81d8ed73f4aa70c3899fcf9568f",
-                  "size": 4198023
+                  "digest": "sha256:cf3ab90d327142ecd704a4c82c563c5df29860877ae31921d864dc210c14b372",
+                  "size": 4197958
                 },
                 {
-                  "digest": "sha256:28e5c192f35e31dd072180dc75257096554327ff284e94638873e9393565314b",
-                  "size": 3762
+                  "digest": "sha256:03ee1a2af20288d31307d95c9c8077a324bb4f0814906299f5bfc176146ffddb",
+                  "size": 3761
                 },
                 {
-                  "digest": "sha256:c908694a28171161c57985687c6bc125c7124ad3699c22eae815a95415f7e6fe",
-                  "size": 1534
+                  "digest": "sha256:f2f8c0317a8c341186bb85f4a19f6fd652fd660f36137887e61640c15236bc1c",
+                  "size": 1536
                 },
                 {
-                  "digest": "sha256:f2e140d4ad15225c4d38d36566acaf8cb805f07612ffa15092469ddc9b47f853",
-                  "size": 7295739
+                  "digest": "sha256:c80d038d47c48771db6ebe39e2b76860b181a6fd512e167fb2082ecb51a9dd0b",
+                  "size": 7295198
                 },
                 {
-                  "digest": "sha256:31351e6fe3dfb399522d0150cb91e2c1daae059786355abdd58a71b3d7ae9d0f",
-                  "size": 553724592
+                  "digest": "sha256:087f8594d872a0546e28565752764694c4341e08d38d79ac00154aef9f7b9b32",
+                  "size": 553843619
                 },
                 {
-                  "digest": "sha256:346aeccb3cf408c7cc0e39e2908a79ee0d843085d2afc757e131ac36625fffe0",
-                  "size": 1288
+                  "digest": "sha256:409b58e53b796d8f7cb564b6a7b612e7578cbe31aba92221b473668f706201fc",
+                  "size": 1290
                 },
                 {
-                  "digest": "sha256:973cd1c1109b3f09e66de7df94ff94586a69c1363c6fa3ceee2dc99f975cdd55",
-                  "size": 29795825
+                  "digest": "sha256:39c268a277d6dc79a3b843477e30545c6b47025b1810c1eb1e5041fd040a4c1b",
+                  "size": 29797721
                 }
               ]
             }
@@ -10084,57 +10011,57 @@
               "simpleTags": [
                 "ubuntu-26.04-amd64"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:591c14c129169e6b43801bffa60d5d6ae0d37716a94a2c85bdfed7475abeda64",
-              "baseImageDigest": "ubuntu.azurecr.io/ubuntu@sha256:51c73e2050b35e6f280a3dc97094b0f511ff56ae62f1cf008e3796626555ac89",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:7b3aa4e76bdaffbcf08222078e9dee7b5ea1a278dabac9a1fa32b5868bf319a2",
+              "baseImageDigest": "ubuntu.azurecr.io/ubuntu@sha256:7087815535cf58d44cf9cfd89b7d24d51ed4b0e267216bae24cccef765598e96",
               "osType": "Linux",
               "osVersion": "resolute",
               "architecture": "amd64",
-              "created": "2026-12-15T08:31:08.6369576Z",
+              "created": "2027-01-01T08:45:27.6334578Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/272da45f0f28d538ff45955c8e9afae8525e0d4a/src/ubuntu/26.04/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:fc5fb8d8997dc48864ab4fb99e2eb84d3796f27c62ecdfba00742f69b50b6610",
-                  "size": 48406548
+                  "digest": "sha256:158f6f2c3d9a89f6df8732035b723ce8fe7a916e030f8e722cf772024af72820",
+                  "size": 48405603
                 },
                 {
-                  "digest": "sha256:0ec376dd4acd803f4685099ff53cf4c6dab94079f163f3663df56b155aaebb67",
-                  "size": 79174540
+                  "digest": "sha256:58dfdb4f275ca21c7fdb0fb01745ff4b71ea7136057e9b08f943191b94faeeb8",
+                  "size": 79174505
                 },
                 {
-                  "digest": "sha256:61f66a58e18224f31761dc23810c013852e870fd35dafeb5aca153df3880ff1d",
-                  "size": 1286589
+                  "digest": "sha256:5e526a8c4d2282773e90fa7fe93f6481c420d605fd96dd57f4d66b22a7037b95",
+                  "size": 1285546
                 },
                 {
-                  "digest": "sha256:35c5c05876175b005f9c7e83650e3bf0bab963a0fa76fae6cfa1ca73905ddee6",
-                  "size": 70897750
+                  "digest": "sha256:5482f5a97a7df26af9a77fce459fb7ea29bad85312880b88000a83a837f2bf12",
+                  "size": 66437780
                 },
                 {
-                  "digest": "sha256:60969b0422c5a3ce2d998b9d0b510bd4d495e76019edf3a1ae8aab3a26fb7f23",
-                  "size": 133751193
+                  "digest": "sha256:08ae6f1305d633a0fb1aab6d3e106aa153a27ef79104a9b700bc98fa047acc6b",
+                  "size": 131809781
                 },
                 {
-                  "digest": "sha256:e289bd2759d1ae63f2543f60229b44b8003dcbaa9d01278c8762c60857a27279",
-                  "size": 868622
+                  "digest": "sha256:ae0e9a66387debca3afb5d3e58ce0501f6dafbebee9ec5a5d2588984552b58dd",
+                  "size": 868618
                 },
                 {
-                  "digest": "sha256:08176911e8aa44a933594eca33782b0679bc1d750734bb00f4fac5a904b98499",
-                  "size": 30777770
+                  "digest": "sha256:c5856c35f1b72aa97e857bea4c74ce5a6e0e3f54f49dffa1719b0ea4e4773ae3",
+                  "size": 28323026
                 },
                 {
-                  "digest": "sha256:79f671daa1a0fe9d090179b8a2cdae38068a4a49f7c9d9d35ada8af581455e9e",
-                  "size": 390109126
+                  "digest": "sha256:b8707064b10803c688cf37266dc8147c604c23bd3d6e6f79e3db6c3f0df55baa",
+                  "size": 388928211
                 },
                 {
-                  "digest": "sha256:474e815aee60e288e7a66a3186104e65abe92c387e7591c7fde8ecf67806d5e3",
-                  "size": 1291
+                  "digest": "sha256:c79286fe03e66cb3bf167d2ee152e5a394abf04017a2b219de5a6434202b1980",
+                  "size": 1294
                 },
                 {
-                  "digest": "sha256:061e132f606220c8d42ae98242ab863bbc69f6f6c8c843fe203da74664d22264",
-                  "size": 407
+                  "digest": "sha256:e8a1b793ad64b23dd99457461830865b59f761f1544801d65af7dab4a5650ebe",
+                  "size": 394
                 },
                 {
-                  "digest": "sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f",
-                  "size": 42167406
+                  "digest": "sha256:7347f6f3f377028b300ecfc48d7370ee211d9abbd4516d96792bfbb592fddfe1",
+                  "size": 42197472
                 }
               ]
             }
@@ -10147,57 +10074,57 @@
               "simpleTags": [
                 "ubuntu-26.04-arm64v8"
               ],
-              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:cdfaf1e1e5258ce1d3b7dcb7b78e1258b24e7a9cc8b1320d86b7b6b2ed1ed95a",
-              "baseImageDigest": "ubuntu.azurecr.io/ubuntu@sha256:51c73e2050b35e6f280a3dc97094b0f511ff56ae62f1cf008e3796626555ac89",
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:82170aa6f816dde38c55d361224ecdd15d289c39dea29cf93dabaa096193f985",
+              "baseImageDigest": "ubuntu.azurecr.io/ubuntu@sha256:7087815535cf58d44cf9cfd89b7d24d51ed4b0e267216bae24cccef765598e96",
               "osType": "Linux",
               "osVersion": "resolute",
               "architecture": "arm64",
-              "created": "2026-12-15T05:20:16.25911Z",
+              "created": "2027-01-01T05:20:36.8854395Z",
               "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/272da45f0f28d538ff45955c8e9afae8525e0d4a/src/ubuntu/26.04/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:220f559e9082c7733891bb85050b9b4bea8a8bcf21492ce5f31a7e6c794d0d63",
-                  "size": 49578980
+                  "digest": "sha256:d017a9541c68e6f7a234b3510464ee1afcf1065266492c9b399cf26cfb2a884e",
+                  "size": 49578176
                 },
                 {
-                  "digest": "sha256:a90cd952a850ab6291c272c8ae7039f8811d215a236cc0685522bf1ac8d3c5bf",
+                  "digest": "sha256:8fb950c5e58561e815cd0a4ebea263687cdd96a4eef7c53435804e2753da47e4",
                   "size": 76625495
                 },
                 {
-                  "digest": "sha256:013c9ff661bf9289e925170b58def6a60f3eb5059a72f86777be5a3e40a31b08",
-                  "size": 1556564
+                  "digest": "sha256:5871ffd8ef75b510237fb56d8a6e67c0cc6f644387bd581a495a3e2674e175fc",
+                  "size": 1555650
                 },
                 {
-                  "digest": "sha256:4deb9cd4f104192ccb4a76c8b0a3e5677e00c7b3d41a7d8da6376b5046025905",
-                  "size": 72122383
+                  "digest": "sha256:9066d24da782dd153ea105ac8bd9c74e691d7e80f41fea77c3d7cc33b80a716d",
+                  "size": 67242324
                 },
                 {
-                  "digest": "sha256:3e4227a2f9ca2eb2ff669d30de56670babd795c5fbf8549d360ea883cfa20bc6",
-                  "size": 137592723
+                  "digest": "sha256:cc7163157cc73017219499047d629235eda8938dec5aada336492d23f091be67",
+                  "size": 135805988
                 },
                 {
-                  "digest": "sha256:9d89ed3459707794bb2cc7b0a7cf64b1229e0f5e36c4550839e28c421e723cf0",
-                  "size": 938581
+                  "digest": "sha256:dddaa336f9f82fb2ce3f5e9f8d0d61c48d4bd4bb5aecc3be478ac7ac056ceb88",
+                  "size": 938582
                 },
                 {
-                  "digest": "sha256:d3f6c9c5935f52ab445435c9b0923350c1618319a1110e734ce462a6c7f7c64d",
-                  "size": 31021676
+                  "digest": "sha256:33e4176c97903a62d1f85f2eb9bd86f202b7898ddaf183227f6419b2beceafb6",
+                  "size": 28567817
                 },
                 {
-                  "digest": "sha256:fc8b2d15aeef2d77f08a83fcadada471ef4b8028929e8ac9706b6f3ff1674fc5",
-                  "size": 374835038
+                  "digest": "sha256:3054268a8048953d3f4ce7fdd5cb6606388205cc825916a56cecf97b3e228cc2",
+                  "size": 373776093
                 },
                 {
-                  "digest": "sha256:731acdfa67775cf64312baf524059694ca6790bca609fdb1dd7a0e155ee9de09",
-                  "size": 1299
+                  "digest": "sha256:2a1c7dba91bf71c4d017e4c55d33b895d8077772432ed40e74585968f63931b5",
+                  "size": 1302
                 },
                 {
-                  "digest": "sha256:cb456b7bdd306013b3e86fd981a2e63258b4fb14dc9cd4f06ffb2a87b362c2dc",
-                  "size": 388
+                  "digest": "sha256:d0671d00cb33fd3db162c33d5a1da6d40af9781995c0d5a640c1a25203dac386",
+                  "size": 391
                 },
                 {
-                  "digest": "sha256:d9711e48cf8a570448c902531a4a78152b15f65dbcdf76b79b0234c293a89628",
-                  "size": 41147176
+                  "digest": "sha256:ff0e108317005f7ee9347e296b91a6759c38987b0c7ccbcf05ec5462218713d7",
+                  "size": 41148839
                 }
               ]
             }
@@ -11470,6 +11397,79 @@
                 {
                   "digest": "sha256:0938cf51b672b81c9804d1d5f0c57031c931f41b279270e84820c63642d6a3bd",
                   "size": 1523059351
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "productVersion": "10.0",
+          "platforms": [
+            {
+              "dockerfile": "src/ubuntu/24.04/net10.0/sdk-electron/amd64/Dockerfile",
+              "simpleTags": [
+                "ubuntu-24.04-net10.0-sdk-electron-amd64",
+                "ubuntu-24.04-net10.0-vscode-csharp-amd64"
+              ],
+              "digest": "mcr.microsoft.com/dotnet-buildtools/prereqs@sha256:4596f111ea5037c1776e876584bc215090b4d29be21a923bdd6685d2ae18e349",
+              "baseImageDigest": "mcr.microsoft.com/dotnet/sdk@sha256:20ea3ff66cb468380b277c332b64cf816a385e44179a11f43fbd9385de4b0f60",
+              "osType": "Linux",
+              "osVersion": "noble",
+              "architecture": "amd64",
+              "created": "2027-01-01T08:42:58.7700431Z",
+              "commitUrl": "https://github.com/dotnet/dotnet-buildtools-prereqs-docker/blob/29108f07237ae93a3fc9faee9b05359d87eab42b/src/ubuntu/24.04/net10.0/sdk-electron/amd64/Dockerfile",
+              "layers": [
+                {
+                  "digest": "sha256:7bed5611951193d171d5a9a4ac747e1d76d032eff4229cf064f0976c4ffd39ce",
+                  "size": 141558469
+                },
+                {
+                  "digest": "sha256:375187ff96b0086db72cf4d1980b3d923757da50d3271add3204c8afddfbfdcd",
+                  "size": 1290
+                },
+                {
+                  "digest": "sha256:70e0a068484338ee7b6febf84bb64a6e383e942d62e6b7bff6d18ee731386b3d",
+                  "size": 18024900
+                },
+                {
+                  "digest": "sha256:35291d58dc3ac00816206a698948112a5df569c15aa3f2fba49fc2c86384b4ab",
+                  "size": 528
+                },
+                {
+                  "digest": "sha256:f41989630f9b2c6e41709ca7562912d8cbda8cf442c46c9657b05bbfdfb5b488",
+                  "size": 18524617
+                },
+                {
+                  "digest": "sha256:b9f6b538f8b6af111e061339b019bdb3f7ac7a474059bbadb4c195b770b72bbc",
+                  "size": 192530178
+                },
+                {
+                  "digest": "sha256:fdb59b3a0b29df89953e8d5903f31fbec90ee4ab2bdab6ba05074966fb15a972",
+                  "size": 23871729
+                },
+                {
+                  "digest": "sha256:d065d8de4b8a6e5958b4174940860411e07718a3d33d43b7bea58410bed6d661",
+                  "size": 12781559
+                },
+                {
+                  "digest": "sha256:26fbdeae697397f569466b0878eb41b88604d6523a1ea8cb4f78335b99f268db",
+                  "size": 153
+                },
+                {
+                  "digest": "sha256:20c89c57a248041bc6cc5ec18c303fc959eef790a35504e97f882537ca7982b1",
+                  "size": 36646467
+                },
+                {
+                  "digest": "sha256:46180883d2fc787ab0a10e187de9b74807e924825e809f771c341467ac16f779",
+                  "size": 3558
+                },
+                {
+                  "digest": "sha256:794e7b271d899c140e2f809548b542bc13353f0825b99d53a1fccba1b4e2395e",
+                  "size": 16756007
+                },
+                {
+                  "digest": "sha256:39c268a277d6dc79a3b843477e30545c6b47025b1810c1eb1e5041fd040a4c1b",
+                  "size": 29797721
                 }
               ]
             }
